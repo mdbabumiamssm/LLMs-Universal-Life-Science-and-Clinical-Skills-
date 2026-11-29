@@ -178,6 +178,10 @@ The **Clinical NLP Skill** converts free-text clinical notes into structured dat
 
 120. **Conversational standardized back-pain intake (candidate workflow)**: Use the crossover study as a candidate reference for interactive elicitation of structured patient responses, distinct from extracting existing clinical notes. Evaluate schema completeness, agreement against reference responses, missing-data handling, usability, and patient preference separately using the example below; student-proxy findings do not establish patient performance or an implemented extractor capability.
 
+121. **Qualitative coding of cancer-care communication (candidate workflow)**: Apply the reviewed codebook and annotation design below to physician-patient transcripts, retain supporting text spans and conversational context, and compare automated codes with human annotations using explicit disagreement adjudication. This is a proposed adaptation, not an implemented feature of the basic extractor.
+
+122. **Nurse-informed SDOH extraction in heart-failure documentation (candidate workflow)**: Apply the domain-presence schema and contextual rules below with clinician-reviewed labels, supporting evidence spans, missing-versus-negative distinctions, and subgroup error analysis. Keep extraction feasibility separate from clinical effectiveness.
+
 ## Workflow
 
 1.  **Input**: A string of clinical text or a text file.
@@ -340,6 +344,40 @@ Evaluate the following independently:
 * **Usability:** Assess usability with a defined instrument such as the System Usability Scale; report completion time and burden separately from data correctness.
 * **Patient preference:** In a patient evaluation, collect agent/form/no-preference choices and reasons after both modes, with response denominators. Keep preference separate from usability and accuracy, and report student-proxy results separately from patient results.
 
+### Case study: qualitative coding of cancer-care communication
+
+**Reviewed codebook ([Table 1 and methods](https://formative.jmir.org/2026/1/e88404/)):** Ten categories cover symptoms (pain, duration, disease, fatigue); emotions (frustration, worry, anxiety); financial (costs/insurance); follow-up and closing (return plans, farewells, testing logistics); health behaviors (alcohol, exercise, sleep, tobacco); medical history (surgery, pregnancy, prior provider, screening); medications (offers/rationale); physical examination (vitals, rectal/hernia exams); psychosocial information (demographics, family, mental health); and test offered (proposals/rationale/diagnostic sequence).
+
+**Reference labels and units:** Three domain experts annotated concepts in 434 standardized-patient transcripts using eHOST over four iterations, measuring Cohen's kappa and resolving disagreements by consensus. Sentence classification assigned one category per sentence. NER aggregated transcripts by patient and used BIOES topic spans across utterances with background `O`; Figure 2 describes token-level tags. Resolve this utterance/token distinction before reproduction.
+
+**Validation design:** Sentence models used an 80:20 train/test split; NER used 80:10:10 train/validation/test with overlapping windows. Comparators included traditional classifiers, SpaCy, BERT, RoBERTa, and zero-shot Qwen3. Evaluation included per-class and support-weighted metrics. Manual validation reviewed 200 transcript instances from an out-of-fold test set. These are not necessarily 200 independent encounters; external validation and manual-review blinding are not established by these methods.
+
+**Local workflow additions (not reported study procedures):**
+
+1. Version the codebook, segmentation rules, and overlap policy. Preserve original transcripts, speaker/turn identifiers, and surrounding question-answer context; map any cleaned or windowed text back to original offsets. Keep topic coding distinct from asserting a diagnosis or patient attribute.
+2. Emit `{transcript_id, speaker, turn_ids, unit_id, code, evidence_span, start_offset, end_offset, codebook_version, model_version, review_status}` for each supported span. Allow separate topic spans within a multitopic utterance; distinguish background `O` from uncertain or unresolvable coding. Never manufacture evidence for an unsupported code.
+3. Obtain independent human annotations before showing model output; retain each annotator's codes and boundaries. Resolve human-human disagreements through documented consensus or a designated adjudicator, retaining original labels, final decision, rationale, and unresolved status. Freeze the reference before scoring automated predictions.
+4. Reserve encounter-disjoint test data, grouping repeated participants and derived windows to prevent leakage. Compare codes on identical units and score exact span-plus-code agreement separately from utterance-level agreement; prespecify any partial-overlap scoring. Report per-code support, precision, recall, F1, confusion counts, and unresolved-case denominators.
+5. Log model-human disagreements as code, boundary, context, or unsupported-inference errors. Review the original supporting text and codebook; preserve both predictions and reference labels. Record adjudicated corrections separately from initial test scores, leave unresolved cases flagged, and restrict codebook/model revisions to development data before a new evaluation.
+
+### Worked example: nurse-informed SDOH extraction in heart failure
+
+**Reviewed schema and context ([journal methods and Table 2](https://academic.oup.com/jamiaopen/article/9/6/ooag191/9122695)):** Six note-level domains are Physical (environment/mobility), Social (support/isolation), Food (food access), Housing (housing/employment/basic needs), Access to care (transport/equipment), and Education (language/health-information understanding). Each is counted once per note: `1` means documented, including favorable conditions or explicit denials of barriers; `0` means undocumented, not a negative social condition. Favorability is contextual, not the primary target. Ambiguous family mentions without involvement/contact do not establish support. Narrative text takes precedence over conflicting templated fields. Rubric examples include mobility aids under Physical, food assistance under Food, and difficulty obtaining medical devices under Access to care. These contextual proxies should not become universal clinical definitions.
+
+**Reviewed evaluation:** Two nurses independently annotated the first 15 notes; one annotated the remaining 85, with disagreements discussed. Ten notes supported prompt development; 90 unique-patient notes supported evaluation. Notes were screened for potential SDOH documentation within one health system. This establishes extraction feasibility in a selected sample, not improved HF outcomes or effectiveness of social interventions.
+
+**Local extraction and review additions (not reported study procedures):** Version the rubric and store `{patient_id, note_id, note_date, domain, documented, condition_status, evidence_span, offsets, context, rubric_version, clinician_label, review_status, adjudication_reason}`. Keep favorable, adverse, mixed, and uncertain conditions separate from documentation presence. For undocumented domains, use a null evidence span and an explicit missingness reason; retain unresolved candidate mentions for review. Preserve both templated and narrative evidence when they conflict, including the reason for preferring one. Require nurse/clinician review of labels and evidence; use independently annotated, adjudicated references for local evaluation and retain original labels alongside corrections. Do not infer poor understanding from nonadherence alone without reviewing alternative explanations.
+
+**Synthetic HF follow-up note:** “Daughter fills his pillbox weekly. Denies difficulty getting to appointments.”
+
+| Domain | Documentation label | Supporting evidence and local interpretation |
+|---|---|---|
+| Social | `1` | “Daughter fills his pillbox weekly” — documented support, favorable |
+| Access to care | `1` | “Denies difficulty getting to appointments” — explicit denial of a barrier, favorable |
+| Food | `0` | No food-related documentation; null span, condition unknown, not food secure |
+
+**Local subgroup error analysis:** Freeze prompts before patient-disjoint testing. Report per-domain TP/FP/FN, precision, recall, F1, and denominators against clinician-reviewed references, separately auditing evidence-span correctness, missing-versus-negative errors, contextual over-inference, and unresolved cases. Prespecify subgroup comparisons using available recorded attributes such as age, sex, race/ethnicity, language, and note type; do not infer demographics from prose. Report subgroup sample sizes, label prevalence, false-positive/false-negative rates, and uncertainty; flag sparse groups rather than claiming parity from unstable estimates. Review errors with nurses across groups, including language/understanding proxies and templated-versus-narrative conflicts. These are proposed audits, not reported subgroup findings. Assess downstream care changes and patient outcomes separately in an appropriate clinical evaluation.
+
 ## References
 
 *   https://pubmed.ncbi.nlm.nih.gov/42021926/
@@ -367,5 +405,9 @@ Evaluate the following independently:
 *   https://pubmed.ncbi.nlm.nih.gov/42893265/ — Source finding for the PECARN extraction-versus-calculation research evaluation; verify full paper and authoritative rule specification before implementation.
 
 *   https://pubmed.ncbi.nlm.nih.gov/43063990/ — Evaluating a Large Language Model Conversational Agent for Collecting Standardized Back Pain Data: A Cross-Over Study of Accuracy, Usability, and User Preference. Methods Inf Med, 2026 Nov 20. Abstract methods reviewed via Europe PMC: https://europepmc.org/article/MED/43063990; full methods unavailable: https://doi.org/10.1055/a-3009-7011. Student-proxy study; local evaluation additions above are not claimed study procedures.
+
+*   https://pubmed.ncbi.nlm.nih.gov/43097417/ — Automated Extraction and Coding of Qualitative Data Within Physician-Patient Communication in Cancer Care Using Natural Language Processing: Development and Validation Study. Reviewed codebook, annotation, and validation methods: https://formative.jmir.org/2026/1/e88404/.
+
+*   https://pubmed.ncbi.nlm.nih.gov/43095285/ — Evaluating the feasibility of a nurse-informed, context-driven large language model pipeline for social determinants of health in heart failure care. Journal schema, contextual annotation rules, and evaluation methods reviewed via indexed full text: https://academic.oup.com/jamiaopen/article/9/6/ooag191/9122695.
 
 <!-- AUTHOR_SIGNATURE: 9a7f3c2e-MD-BABU-MIA-2026-MSSM-SECURE -->

@@ -36,6 +36,8 @@ measurable_outcome: 'Deliver a ranked therapy list with OncoKB/NCCN citations pl
 3. Biomarker summary (TMB, MSI, PD-L1 if provided) and missing-test checklist.
 
 ## Core Capabilities
+- Evaluate head-and-neck tumor-board decision support by comparing retrieval-augmented and baseline responses to the same cases under blinded specialist review (PMID: 43102898). Before adopting the study's evaluation design, extract and verify its actual retrieval sources, case-selection methods, and scoring criteria from the primary report; record unavailable details as gaps. Assess evidence attribution, unsupported recommendations, agreement with tumor-board decisions, and agreement among reviewers as explicit local evaluation criteria, distinguishing these from the study's reported measures. Do not presume retrieval improves performance or patient outcomes; retain specialist review before clinical use.
+
 ### GI Cancer AI Support
 - Use AI-supported imaging and pathology review, molecular profiling synthesis, treatment-selection drafts, and response-monitoring summaries as GI-cancer decision support; document the intended use, evidence source, validation setting and population, external or prospective validation status, limitations, and uncertainty, and require local workflow validation plus relevant specialist and multidisciplinary tumor-board review before clinical or care-changing use.
 
@@ -72,6 +74,7 @@ measurable_outcome: 'Deliver a ranked therapy list with OncoKB/NCCN citations pl
 ## References
 - See `README.md` for detailed workflow plus cited Nature Cancer study.
 - https://pubmed.ncbi.nlm.nih.gov/42044465/
+- https://pubmed.ncbi.nlm.nih.gov/43102898/
 
 
 <!-- AUTHOR_SIGNATURE: 9a7f3c2e-MD-BABU-MIA-2026-MSSM-SECURE -->
