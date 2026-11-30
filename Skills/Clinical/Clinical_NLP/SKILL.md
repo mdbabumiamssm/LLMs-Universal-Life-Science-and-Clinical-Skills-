@@ -182,6 +182,10 @@ The **Clinical NLP Skill** converts free-text clinical notes into structured dat
 
 122. **Nurse-informed SDOH extraction in heart-failure documentation (candidate workflow)**: Apply the domain-presence schema and contextual rules below with clinician-reviewed labels, supporting evidence spans, missing-versus-negative distinctions, and subgroup error analysis. Keep extraction feasibility separate from clinical effectiveness.
 
+123. **Reproducible qualitative topic coding (candidate workflow)**: Keep communication-topic labels separate from clinical entities and patient assertions. Use the sentence-level example below, freeze the codebook and annotation unit, and score against consensus human references; resolve the study’s category and BIOES-unit discrepancies before attempting full replication.
+
+124. **Context-sensitive HF social-needs abstraction (candidate workflow)**: Extend the nurse-informed SDOH example with separate documentation, need-assertion, and temporal fields; distinguish explicit needs from contextual inferences, preserve missing information, and validate against nurse-reviewed references without interpreting feasibility as clinical effectiveness.
+
 ## Workflow
 
 1.  **Input**: A string of clinical text or a text file.
@@ -352,6 +356,10 @@ Evaluate the following independently:
 
 **Validation design:** Sentence models used an 80:20 train/test split; NER used 80:10:10 train/validation/test with overlapping windows. Comparators included traditional classifiers, SpaCy, BERT, RoBERTa, and zero-shot Qwen3. Evaluation included per-class and support-weighted metrics. Manual validation reviewed 200 transcript instances from an out-of-fold test set. These are not necessarily 200 independent encounters; external validation and manual-review blinding are not established by these methods.
 
+**Validation details ([methods and Table 3](https://formative.jmir.org/2026/1/e88404/)):** Final human agreement was Cohen’s κ = 0.89. Evaluation used precision, recall, specificity, F1, accuracy, and AUC, with support-weighted summaries. Table 3 aggregates BIOES tags by category over labeled tokens: RoBERTa’s weighted precision, recall, and F1 were each 83%; these are not exact-span scores. Separate manual review reported F1 91%, sensitivity 89%, and specificity 74%. Table 3 includes categories absent from Table 1, such as introduction and possible diagnoses; obtain the final label mapping before replicating its results.
+
+**Reproducible coding example (synthetic local fixture, not a study prediction):** Use the reviewed Table 1 codebook above and one complete sentence as the unit. Input: `What is the price of this test?` Expected topic output: `{"label": "Financial"}`. The sentence discusses test cost; it does not establish financial hardship, a performed test, or a clinical entity. Preserve the full sentence as evidence. For local validation, have reviewers independently code the same units and resolve disagreements before scoring; this single fixture checks schema interpretation, not model accuracy. Do not infer BIOES boundaries or reproduce the full model from this sentence example.
+
 **Local workflow additions (not reported study procedures):**
 
 1. Version the codebook, segmentation rules, and overlap policy. Preserve original transcripts, speaker/turn identifiers, and surrounding question-answer context; map any cleaned or windowed text back to original offsets. Keep topic coding distinct from asserting a diagnosis or patient attribute.
@@ -366,7 +374,9 @@ Evaluate the following independently:
 
 **Reviewed evaluation:** Two nurses independently annotated the first 15 notes; one annotated the remaining 85, with disagreements discussed. Ten notes supported prompt development; 90 unique-patient notes supported evaluation. Notes were screened for potential SDOH documentation within one health system. This establishes extraction feasibility in a selected sample, not improved HF outcomes or effectiveness of social interventions.
 
-**Local extraction and review additions (not reported study procedures):** Version the rubric and store `{patient_id, note_id, note_date, domain, documented, condition_status, evidence_span, offsets, context, rubric_version, clinician_label, review_status, adjudication_reason}`. Keep favorable, adverse, mixed, and uncertain conditions separate from documentation presence. For undocumented domains, use a null evidence span and an explicit missingness reason; retain unresolved candidate mentions for review. Preserve both templated and narrative evidence when they conflict, including the reason for preferring one. Require nurse/clinician review of labels and evidence; use independently annotated, adjudicated references for local evaluation and retain original labels alongside corrections. Do not infer poor understanding from nonadherence alone without reviewing alternative explanations.
+**Reported output and validation detail ([methods, Tables 1–3](https://academic.oup.com/jamiaopen/article/9/6/ooag191/9122695)):** Prompts requested domain presence/absence plus a short justification drawn from the note; post-processing produced six binary domain labels, not a temporal social-needs JSON schema. The first 10 development notes belonged to the 15 double-annotated notes (Cohen’s kappa 0.57). GPT-4o-mini and LLaMA 3.1 70B were evaluated with single-domain and all-domain prompts against final human labels using precision, recall, and F1. Malformed outputs were manually checked and reprocessed. The predominantly single-annotator reference and selected, single-system sample limit validation; no independent external evaluation was established.
+
+**Local extraction and review additions (not reported study procedures):** Version the rubric and store `{patient_id, note_id, note_date, domain, documented, condition_status, need_assertion, inference_basis, temporal_status, event_time, temporal_anchor, missingness_reason, evidence_span, offsets, context, rubric_version, clinician_label, review_status, adjudication_reason}`. Keep favorable, adverse, mixed, and uncertain conditions separate from documentation presence. For undocumented domains, use a null evidence span and an explicit missingness reason; retain unresolved candidate mentions for review. Preserve both templated and narrative evidence when they conflict, including the reason for preferring one. Require nurse/clinician review of labels and evidence; use independently annotated, adjudicated references for local evaluation and retain original labels alongside corrections. Do not infer poor understanding from nonadherence alone without reviewing alternative explanations.
 
 **Synthetic HF follow-up note:** “Daughter fills his pillbox weekly. Denies difficulty getting to appointments.”
 
@@ -375,6 +385,17 @@ Evaluate the following independently:
 | Social | `1` | “Daughter fills his pillbox weekly” — documented support, favorable |
 | Access to care | `1` | “Denies difficulty getting to appointments” — explicit denial of a barrier, favorable |
 | Food | `0` | No food-related documentation; null span, condition unknown, not food secure |
+
+**Temporal and inference extension (synthetic local example, not the paper’s schema):** For a follow-up note dated `2026-11-20`: “Last month he missed a cardiology visit because he could not afford bus fare. Now his daughter drives him to appointments. He becomes breathless on the stairs to his third-floor apartment; there is no elevator.”
+
+| Domain/evidence | Documentation | Local need assertion and temporal context |
+|---|---|---|
+| Access to care: “Last month he missed a cardiology visit because he could not afford bus fare” | `1` | `explicit_need`; historical transport-cost barrier, `event_time: 2026-10` at month precision, anchored to the note date; no invented day |
+| Access to care: “Now his daughter drives him to appointments” | `1` | `explicit_support`; current transport support, not proof of permanent resolution of the earlier barrier |
+| Physical: “He becomes breathless on the stairs to his third-floor apartment; there is no elevator” | `1` | `contextual_inference`; possible current accessibility need supported jointly by exertional symptoms and building context; nurse review required before treating it as an established unmet need |
+| Food: no supporting mention | `0` | `unknown`; null evidence/time, `missingness_reason: not_documented`; no food-security inference |
+
+Keep the two transport assertions separately while counting Access to care only once at note level. Use `need_assertion` values such as `explicit_need`, `explicit_denial`, `explicit_support`, `contextual_inference`, or `unknown`; record the evidence and rubric rule behind an inference. A domain label alone never establishes an adverse or unmet need. Preserve historical, current, planned, and unknown timing; leave unsupported event times null and do not carry historical needs forward as current without evidence. Documented plans are not completed support. For ambiguous context, retain a review candidate without forcing a positive domain label. Locally validate need assertions, inferred-versus-explicit distinctions, missingness, and temporal anchors separately from the paper’s binary documentation task; preserve nurse adjudication decisions and unresolved cases.
 
 **Local subgroup error analysis:** Freeze prompts before patient-disjoint testing. Report per-domain TP/FP/FN, precision, recall, F1, and denominators against clinician-reviewed references, separately auditing evidence-span correctness, missing-versus-negative errors, contextual over-inference, and unresolved cases. Prespecify subgroup comparisons using available recorded attributes such as age, sex, race/ethnicity, language, and note type; do not infer demographics from prose. Report subgroup sample sizes, label prevalence, false-positive/false-negative rates, and uncertainty; flag sparse groups rather than claiming parity from unstable estimates. Review errors with nurses across groups, including language/understanding proxies and templated-versus-narrative conflicts. These are proposed audits, not reported subgroup findings. Assess downstream care changes and patient outcomes separately in an appropriate clinical evaluation.
 
@@ -409,5 +430,9 @@ Evaluate the following independently:
 *   https://pubmed.ncbi.nlm.nih.gov/43097417/ — Automated Extraction and Coding of Qualitative Data Within Physician-Patient Communication in Cancer Care Using Natural Language Processing: Development and Validation Study. Reviewed codebook, annotation, and validation methods: https://formative.jmir.org/2026/1/e88404/.
 
 *   https://pubmed.ncbi.nlm.nih.gov/43095285/ — Evaluating the feasibility of a nurse-informed, context-driven large language model pipeline for social determinants of health in heart failure care. Journal schema, contextual annotation rules, and evaluation methods reviewed via indexed full text: https://academic.oup.com/jamiaopen/article/9/6/ooag191/9122695.
+
+*   https://pubmed.ncbi.nlm.nih.gov/43097417/ — Additional review for the sentence-coding fixture: Table 1 codebook, human consensus process, and Table 3 token-level validation; category mapping remains unresolved.
+
+*   https://pubmed.ncbi.nlm.nih.gov/43095285/ — Additional schema and validation review for the temporal/contextual example above; temporal and need-assertion fields are local extensions, not reported study outputs.
 
 <!-- AUTHOR_SIGNATURE: 9a7f3c2e-MD-BABU-MIA-2026-MSSM-SECURE -->
