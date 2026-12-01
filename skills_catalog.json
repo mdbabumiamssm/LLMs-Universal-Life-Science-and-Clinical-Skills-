@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-21T13:46:00.582864+00:00",
+  "generated_at": "2026-12-01T14:25:40.700921+00:00",
   "generator": "ARTIFICIALINTELLIGENCEGROUP-pipeline v1.0",
-  "total_skills": 1257,
+  "total_skills": 1265,
   "total_errors": 16,
   "skills": [
     {
@@ -981,6 +981,29 @@
       ]
     },
     {
+      "name": "clinical-agent-judge-fault-injection-audits",
+      "description": "Audit clinical agent judges using verified trajectories and controlled faulty counterparts, measuring safety detection and false positives separately from task success.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Clinical/ClinicalAgentJudgeFaultInjectionAudits_Agent/SKILL.md",
+      "relative_path": "Clinical/ClinicalAgentJudgeFaultInjectionAudits_Agent/SKILL.md",
+      "last_modified": "2026-11-25T16:28:41.667399+00:00",
+      "body_length": 8492,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
       "name": "clinical-ehr-derivation-agent-evaluation",
       "description": "Specify clinical EHR derivations and evaluate coding agents against reviewed references using M4Bench-style controls for item codes, time windows, missingness, and output grain.",
       "tool_type": "",
@@ -1364,8 +1387,8 @@
       ],
       "file_path": "Skills/Clinical/Clinical_NLP/SKILL.md",
       "relative_path": "Clinical/Clinical_NLP/SKILL.md",
-      "last_modified": "2026-11-18T14:16:05.773169+00:00",
-      "body_length": 97427,
+      "last_modified": "2026-11-29T16:34:27.165378+00:00",
+      "body_length": 115777,
       "capabilities": [
         "When to Use This Skill",
         "Core Capabilities",
@@ -1378,6 +1401,9 @@
         "Worked example: PECARN intra-abdominal injury inputs",
         "Worked example: breast pathology biomarkers and triple-negative classification",
         "Worked example: stroke-registry complication classification",
+        "Worked example: conversational back-pain intake",
+        "Case study: qualitative coding of cancer-care communication",
+        "Worked example: nurse-informed SDOH extraction in heart failure",
         "References"
       ]
     },
@@ -1699,8 +1725,8 @@
       ],
       "file_path": "Skills/Clinical/Oncology/Precision_Oncology_Agent/SKILL.md",
       "relative_path": "Clinical/Oncology/Precision_Oncology_Agent/SKILL.md",
-      "last_modified": "2026-10-10T13:40:11.156930+00:00",
-      "body_length": 8604,
+      "last_modified": "2026-11-30T15:37:34.674993+00:00",
+      "body_length": 11290,
       "capabilities": [
         "At-a-Glance",
         "Inputs",
@@ -1924,8 +1950,8 @@
       ],
       "file_path": "Skills/Clinical/TestTimeKnowledgeClinicalLlm_Agent/SKILL.md",
       "relative_path": "Clinical/TestTimeKnowledgeClinicalLlm_Agent/SKILL.md",
-      "last_modified": "2026-11-15T14:46:12.221507+00:00",
-      "body_length": 22747,
+      "last_modified": "2026-11-29T16:32:40.553978+00:00",
+      "body_length": 26432,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
@@ -2543,7 +2569,7 @@
       ],
       "file_path": "Skills/Drug_Discovery/BidirectionalDrugTargetScreeningAudit_Agent/SKILL.md",
       "relative_path": "Drug_Discovery/BidirectionalDrugTargetScreeningAudit_Agent/SKILL.md",
-      "last_modified": "2026-11-21T13:43:04.117506+00:00",
+      "last_modified": "2026-11-21T13:46:08.809242+00:00",
       "body_length": 9673,
       "capabilities": [
         "Overview",
@@ -10128,6 +10154,29 @@
       ]
     },
     {
+      "name": "biomedical-vlm-article-structure-pretraining",
+      "description": "Prepare and audit biomedical VLM pretraining that uses article, figure, and panel relationships, with provenance tracking, matched image-caption baselines, and article-level leakage controls.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Foundation_Models/BiomedicalVlmArticleStructurePretraining_Agent/SKILL.md",
+      "relative_path": "Foundation_Models/BiomedicalVlmArticleStructurePretraining_Agent/SKILL.md",
+      "last_modified": "2026-11-25T16:26:36.925797+00:00",
+      "body_length": 8699,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
       "name": "heimdall-single-cell-tokenization-evaluation",
       "description": "Evaluate how tokenization affects single-cell foundation models with Heimdall, reproducing documented comparisons under controlled preprocessing, partitions, model settings, and evaluation tasks.",
       "tool_type": "",
@@ -17502,6 +17551,33 @@
       ]
     },
     {
+      "name": "biorxiv-medrxiv-mcp-search",
+      "description": "Connect to the bioRxiv/medRxiv MCP server to search preprints by DOI, date interval, keyword, or author and retrieve version-aware records with reproducible provenance.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/MCP_Servers/BiorxivMedrxivMcpSearch_Agent/SKILL.md",
+      "relative_path": "MCP_Servers/BiorxivMedrxivMcpSearch_Agent/SKILL.md",
+      "last_modified": "2026-12-01T14:24:26.261495+00:00",
+      "body_length": 13025,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Connection setup",
+        "Verified tool contract",
+        "Workflow",
+        "Failure handling and completion",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
       "name": "genefoundry-biomedical-mcp-gateway",
       "description": "Configure GeneFoundry biomedical MCP access, discover and route namespaced tools, and retrieve genetics and protein evidence with source provenance and explicit upstream failure handling.",
       "tool_type": "",
@@ -17514,13 +17590,36 @@
       ],
       "file_path": "Skills/MCP_Servers/GenefoundryBiomedicalMcpGateway_Agent/SKILL.md",
       "relative_path": "MCP_Servers/GenefoundryBiomedicalMcpGateway_Agent/SKILL.md",
-      "last_modified": "2026-11-21T13:45:10.828322+00:00",
+      "last_modified": "2026-11-21T13:46:08.809242+00:00",
       "body_length": 9536,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
         "Core Capabilities",
         "Execution workflow and completion check",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
+      "name": "genefoundry-biomedical-mcp-routing",
+      "description": "Configure GeneFoundry and discover namespaced biomedical MCP tools through one gateway, preserving provenance and validating identifiers, genome assemblies, and upstream failures.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/MCP_Servers/GenefoundryBiomedicalMcpRouting_Agent/SKILL.md",
+      "relative_path": "MCP_Servers/GenefoundryBiomedicalMcpRouting_Agent/SKILL.md",
+      "last_modified": "2026-12-01T14:25:36.025322+00:00",
+      "body_length": 11127,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
         "Inputs / Outputs",
         "References"
       ]
@@ -17605,7 +17704,7 @@
       ],
       "file_path": "Skills/MCP_Servers/PubmedEuropePmcLiteratureMcp_Agent/SKILL.md",
       "relative_path": "MCP_Servers/PubmedEuropePmcLiteratureMcp_Agent/SKILL.md",
-      "last_modified": "2026-11-21T13:45:56.841259+00:00",
+      "last_modified": "2026-11-21T13:46:08.809242+00:00",
       "body_length": 6997,
       "capabilities": [
         "Overview",
@@ -17865,11 +17964,12 @@
       ],
       "file_path": "Skills/Machine_Learning/machine-learning/model-validation/SKILL.md",
       "relative_path": "Machine_Learning/machine-learning/model-validation/SKILL.md",
-      "last_modified": "2026-10-25T12:50:34.646639+00:00",
-      "body_length": 7599,
+      "last_modified": "2026-11-29T16:31:58.270196+00:00",
+      "body_length": 11405,
       "capabilities": [
         "Core Capabilities",
         "Clinical Risk-Prediction Comparison Template",
+        "Clinical LLM Safety Evaluation Extension",
         "Why Nested CV Matters",
         "Nested Cross-Validation",
         "Stratified K-Fold",
@@ -19912,6 +20012,29 @@
         "Special Considerations",
         "FDA-Cleared ctDNA Tests",
         "Author"
+      ]
+    },
+    {
+      "name": "bioscore-pathology-foundation-model-evaluation",
+      "description": "Evaluate biological representations in pathology image encoders using BioScore, sparse features, and spatial transcriptomic cell-identity references alongside downstream task metrics.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Pathology_AI/BioscorePathologyFoundationModelEvaluation_Agent/SKILL.md",
+      "relative_path": "Pathology_AI/BioscorePathologyFoundationModelEvaluation_Agent/SKILL.md",
+      "last_modified": "2026-11-26T15:35:34.298123+00:00",
+      "body_length": 6599,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
       ]
     },
     {
@@ -28810,7 +28933,7 @@
       ],
       "file_path": "Skills/Research_Tools/OpenScienceResearchWorkbench_Agent/SKILL.md",
       "relative_path": "Research_Tools/OpenScienceResearchWorkbench_Agent/SKILL.md",
-      "last_modified": "2026-11-21T13:43:59.619423+00:00",
+      "last_modified": "2026-11-21T13:46:08.809242+00:00",
       "body_length": 6678,
       "capabilities": [
         "Overview",
@@ -30857,6 +30980,55 @@
       ]
     },
     {
+      "name": "scatter-spatial-cell-state-deconvolution",
+      "description": "Prepare and validate SCATTER analyses of mixed spatial transcriptomic spots to estimate cell-type proportions and spot-specific relative expression using coordinates and annotated single-cell references.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Spatial_Omics/ScatterSpatialCellStateDeconvolution_Agent/SKILL.md",
+      "relative_path": "Spatial_Omics/ScatterSpatialCellStateDeconvolution_Agent/SKILL.md",
+      "last_modified": "2026-11-26T15:38:35.214375+00:00",
+      "body_length": 9112,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Execution scope and acceptance",
+        "Inputs / Outputs",
+        "Inputs",
+        "Outputs",
+        "References"
+      ]
+    },
+    {
+      "name": "spadag-spatial-regulatory-graph-inference",
+      "description": "Prepare spatial transcriptomics data and use SpaDAG to infer regional directed regulatory graphs, quantify posterior uncertainty, and investigate changes in edge direction.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Spatial_Omics/SpadagSpatialRegulatoryGraphInference_Agent/SKILL.md",
+      "relative_path": "Spatial_Omics/SpadagSpatialRegulatoryGraphInference_Agent/SKILL.md",
+      "last_modified": "2026-11-25T16:27:45.178931+00:00",
+      "body_length": 8059,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
       "name": "voice-histology-transcriptome-prediction",
       "description": "Prepare H&E images for VOICE single-cell transcriptome prediction, verify model access and spatial alignment, and evaluate predicted expression against held-out measurements.",
       "tool_type": "",
@@ -31866,6 +32038,29 @@
       "relative_path": "Transcriptomics/LineageContextCellDynamics_Agent/SKILL.md",
       "last_modified": "2026-10-30T13:37:26.380994+00:00",
       "body_length": 9882,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
+      "name": "scatter-spatial-cell-state-deconvolution",
+      "description": "Estimate cell-type proportions and spatial cell-state expression with SCATTER from mixed spatial counts, coordinates, and annotated single-cell references, with reference-mismatch checks.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Transcriptomics/ScatterSpatialCellStateDeconvolution_Agent/SKILL.md",
+      "relative_path": "Transcriptomics/ScatterSpatialCellStateDeconvolution_Agent/SKILL.md",
+      "last_modified": "2026-11-27T13:28:11.075908+00:00",
+      "body_length": 7652,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
