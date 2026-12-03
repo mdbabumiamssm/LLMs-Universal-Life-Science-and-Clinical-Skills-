@@ -10,7 +10,7 @@ keywords:
   - evaluation
 measurable_outcome: Produce an evidence-grounded scientific agent plan with autonomy class, data/tool boundary, human checkpoint, validation endpoint, and rollback criteria within 2 hours.
 metadata:
-  author: Biomedical OS Team
+  author: MD BABU MIA
   version: "2026.05"
 source_reliability:
   - source: primary_literature
@@ -46,6 +46,18 @@ Use this skill when the task is not just literature summarization, but a researc
 - **SPARK**: pathology-agent framework that uses language-mediated agents to generate biologically meaningful tumor-analysis concepts without additional model training.
 - **Biomni**: general-purpose biomedical agent pattern for broad tool ecosystems, useful as an orchestrator only when task boundaries and validation gates are explicit.
 
+## Core Capabilities
+
+- **PoSyMed systems-biology orchestration (December 2026)**: assess human-supervised, typed DAG execution restricted to validated, published Tool-Store versions. Demonstrated integrations include DysRegNet, Spycone, MoSBi, MOFA2, BiCoN, SCANet, and SpliceDrift, alongside extraction, preprocessing, clustering, and regression tools. Interfaces include the web UI, dialogue assistance, REST API, MCP server, and WebSocket updates. Provenance links graph steps to tool/image versions, inputs, hyperparameters, outputs, logs, and execution states. Evaluation covered 20 tools with 33 configurations repeated five times, plus 10 workflows/12 executions spanning single-step, linear, branching, comparative, and split-and-merge patterns. Checks covered build/publication/execution, returned artifacts, graph validity, ordering, parameter binding, and repeatability. LLM evaluation used 120 questions (including 30 clarification cases), four models, tool-call and response assessment, and an LLM judge with manual corrections; it was not a comparative scientific-agent benchmark. See the [study](https://ai.jmir.org/2026/1/e99121).
+
+### PoSyMed deployment and reproducibility
+
+The current shared backend's development quickstart requires **Java 25 and Docker**, includes a Maven wrapper, and uses Quarkus Dev Services for databases and orchestration. Build with `./mvnw clean install`; module setup copies `.env.example` and `orch_secrets.env.example` into local configuration files and requires filling their secrets before `./mvnw compile quarkus:dev`. These are backend development requirements, not a verified standalone PoSyMed installation recipe; pin the source revision and consult its deployment documentation before provisioning the complete system. See the [backend README](https://github.com/FedLearnNet/Learning-APIs).
+
+**Artifact-backed replay example (not executed here):** use the study's fetch–encode workflow, UciFetch → OneHotEncoding. Obtain `workflows/R3.pdf` and run folder `workflows/5/` from the [evaluation repository](https://github.com/SimonSuewerUHH/posymed-experiments). Record the repository commit; recover inputs, parameters, and tool versions from the report and step artifacts. On a configured PoSyMed instance, verify those published versions exist, reconstruct the documented mapping, and repeat execution while comparing intermediate/final outputs and logs with the archived artifacts. Report missing version/configuration information as a reproduction gap rather than substituting defaults. The repository supplies reports and step-wise inputs/outputs, not evidence that a fresh installation was reproduced here.
+
+**Scope comparison:** for the options described above, route fixed, registered-tool analysis pipelines to PoSyMed; retain Co-Scientist for hypothesis-generation use cases, Robin for lab feedback loops, CellVoyager for autonomous notebook analysis, SPARK for pathology concepts, and Biomni for broader biomedical tool orchestration. This is a scope-based routing assessment, not a performance ranking. PoSyMed's documented execution boundary does not establish autonomous discovery, wet-lab control, or arbitrary tool installation.
+
 ## Guardrails
 
 - Separate "agent proposed" from "experimentally validated" in every report.
@@ -61,3 +73,9 @@ Use this skill when the task is not just literature summarization, but a researc
 - State the scientific claim boundary and validation endpoint.
 - State the human checkpoint and rollback trigger.
 - Include citations or source IDs for every current-system claim.
+
+## References
+
+- [Biomedical Systems Biology Workflow Orchestration and Execution With PoSyMed: System Description and Evaluation Study — PubMed PMID 43118369](https://pubmed.ncbi.nlm.nih.gov/43118369/). JMIR AI, December 1, 2026. [Full text](https://ai.jmir.org/2026/1/e99121), doi:10.2196/99121.
+- [PoSyMed evaluation artifacts and execution reports](https://github.com/SimonSuewerUHH/posymed-experiments).
+- [Shared FL-Net/PoSyMed backend requirements and development quickstart](https://github.com/FedLearnNet/Learning-APIs).
