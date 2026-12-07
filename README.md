@@ -3,7 +3,7 @@
 _A research-grade Biomedical OS for reproducible, agentic life-science and clinical AI workflows._
 
 ![Status](https://img.shields.io/badge/Status-Active-green)
-![Skills](https://img.shields.io/badge/Skills-1207-blue)
+![Skills](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmdbabumiamssm%2FLLMs-Universal-Life-Science-and-Clinical-Skills-%2Fmain%2Fskills_catalog.json&query=%24.total_skills&label=Cataloged%20skills&color=blue)
 ![Tests](https://img.shields.io/badge/BioKernel%20tests-74%20passing-brightgreen)
 ![Domains](https://img.shields.io/badge/Domains-Clinical%20%7C%20Genomics%20%7C%20Drug%20Discovery%20%7C%20Agentic%20AI-purple)
 ![Runtime](https://img.shields.io/badge/Runtime-BioKernel%20%7C%20MCP%20%7C%20Multi--LLM-orange)
@@ -14,7 +14,7 @@ _A research-grade Biomedical OS for reproducible, agentic life-science and clini
 
 ## 🧬 Research purpose
 
-This repository is designed for researchers who want to turn biomedical AI from isolated prompts into reproducible, inspectable units of scientific work. It organizes **1207 skills across 54 categories** into a structured library of `SKILL.md` files, reference notes, runtime adapters, and evaluation assets. The central idea is simple: a biomedical agent should know its domain, cite its evidence, use tools deliberately, preserve provenance, and stop at the right human review boundary.
+This repository is designed for researchers who want to turn biomedical AI from isolated prompts into reproducible, inspectable units of scientific work. The [skills index](#skills-index) reports the current cataloged skill and category totals. The library contains `SKILL.md` files, reference notes, runtime adapters, and evaluation assets. The central idea is simple: a biomedical agent should know its domain, cite its evidence, use tools deliberately, preserve provenance, and stop at the right human review boundary.
 
 The repository supports translational research, clinical informatics, genomics, spatial and single-cell analysis, digital pathology, drug discovery, research automation, and modern agentic AI infrastructure. Its runtime layer, **BioKernel**, routes natural-language research questions to appropriate skills, composes multi-step workflows, and evaluates outputs with biomedical rubrics.
 
