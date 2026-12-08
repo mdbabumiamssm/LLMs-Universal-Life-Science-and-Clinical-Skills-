@@ -186,6 +186,8 @@ The **Clinical NLP Skill** converts free-text clinical notes into structured dat
 
 124. **Context-sensitive HF social-needs abstraction (candidate workflow)**: Extend the nurse-informed SDOH example with separate documentation, need-assertion, and temporal fields; distinguish explicit needs from contextual inferences, preserve missing information, and validate against nurse-reviewed references without interpreting feasibility as clinical effectiveness.
 
+125. **EEG-report seizure and ictal-interictal continuum extraction (candidate workflow)**: Extract documented report findings, not diagnoses from raw EEG. The [study abstract](https://pubmed.ncbi.nlm.nih.gov/43038589/) describes normalization, rule-based segment filtering, focused prompts, LLM extraction, and post-processing. Reported fields comprise seizure presence, count, burden, and timing, plus frequency and prevalence of lateralized/generalized periodic discharges (LPD/GPD) and generalized/lateralized rhythmic delta activity (GRDA/LRDA). Evaluation used 1,500 balanced expert-reviewed samples from a pipeline applied to 156,582 reports across three health systems. Average seizure accuracy was 0.94; pattern-detection accuracy was LPD 0.97, GPD 0.96, and GRDA/LRDA 0.97. Mean frequency/prevalence agreement was 0.94/0.93; the abstract does not identify the agreement statistic. Full annotation labels, temporal normalization, negation rules, reviewer counts, and reference-standard adjudication remain unverified because full methods were inaccessible. As local adaptation requirements, preserve evidence spans and event-time context, separate current findings from historical mentions, explicit negatives, and missing information, and establish clinician-reviewed reference labels before validation. Do not infer the study's specificity by site without resolving its inconsistent institution counts, or treat these results as benchmarks for this skill's basic extractor.
+
 ## Workflow
 
 1.  **Input**: A string of clinical text or a text file.
@@ -434,5 +436,7 @@ Keep the two transport assertions separately while counting Access to care only 
 *   https://pubmed.ncbi.nlm.nih.gov/43097417/ — Additional review for the sentence-coding fixture: Table 1 codebook, human consensus process, and Table 3 token-level validation; category mapping remains unresolved.
 
 *   https://pubmed.ncbi.nlm.nih.gov/43095285/ — Additional schema and validation review for the temporal/contextual example above; temporal and need-assertion fields are local extensions, not reported study outputs.
+
+*   https://pubmed.ncbi.nlm.nih.gov/43038589/ — Automated extraction of seizures and ictal-interictal continuum patterns from EEG reports to enable large-scale neurophysiology and neurocritical care research. Int J Med Inform, 2027 Feb; online 2026 Nov 13. Abstract reviewed; full annotation and reference-standard methods remain unverified. https://doi.org/10.1016/j.ijmedinf.2026.106816.
 
 <!-- AUTHOR_SIGNATURE: 9a7f3c2e-MD-BABU-MIA-2026-MSSM-SECURE -->

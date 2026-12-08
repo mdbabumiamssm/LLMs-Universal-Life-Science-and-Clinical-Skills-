@@ -49,6 +49,8 @@ The **Multimodal Radpath Fusion Agent** integrates diverse clinical data sources
 
 7. **Dermatology and Dermoscopic Image Triage**: Evaluate clinical and dermoscopic images for basal cell carcinoma and common mimickers as multimodal LLM decision support, with explicit image-quality constraints, differential diagnosis limits, and clinician-overread safeguards.
 
+8. **Conflict-Aware Breast Cancer Decision Support (BreastAID)**: Use BreastAID as a reported feasibility example for discordant or incomplete imaging, pathology, and clinical evidence. The available abstract describes modality-specific perception, a central evidence memory, symbolic guideline constraints, and constrained LLM-assisted arbitration producing structured conflict explanations and evidence summaries to support auditability. The exact conflict representation and conclusion-audit procedure were not verified from full text or a matching implementation; do not infer an evidence schema or reproducible audit protocol. Evaluation used a synthetic reasoning benchmark aligning evidence across patients (conflict-case accuracy 0.921, unsupported reasoning error rate 0.100, conflict-detection F1 0.904) and three retrospective institutional cohorts (diagnostic accuracies 93.2%, 95.3%, 89.4%), with conventional fusion and structured-evidence LLM comparators. Treat these as feasibility and reasoning-reliability findings, requiring prospective patient-level multimodal and clinical-workflow validation before deployment. See the BreastAID reference and abstract mirror below.
+
 ## Supported Modalities
 
 | Modality | Data Type | Features Extracted |
@@ -214,5 +216,6 @@ AI Group - Biomedical AI Platform
 ## References
 
 - https://pubmed.ncbi.nlm.nih.gov/41952838/
+- BreastAID: an auditable conflict-aware multimodal reasoning framework for breast cancer decision support. https://pubmed.ncbi.nlm.nih.gov/43110578/ — Abstract accessed through [JoVE's mirror](https://visualize.jove.com/43110578-breastaid-an-auditable-conflict-aware-multimodal-reasoning-framework-for-breast-cancer-decision-support); full text and a matching implementation were not verified.
 
 <!-- AUTHOR_SIGNATURE: 9a7f3c2e-MD-BABU-MIA-2026-MSSM-SECURE -->
