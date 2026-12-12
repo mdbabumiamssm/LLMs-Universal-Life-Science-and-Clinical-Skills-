@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-01T14:25:40.700921+00:00",
+  "generated_at": "2026-12-12T02:08:32.995537+00:00",
   "generator": "ARTIFICIALINTELLIGENCEGROUP-pipeline v1.0",
-  "total_skills": 1265,
+  "total_skills": 1277,
   "total_errors": 16,
   "skills": [
     {
@@ -863,13 +863,16 @@
       ],
       "file_path": "Skills/Agentic_AI/Scientific_Discovery_Agents_2026/SKILL.md",
       "relative_path": "Agentic_AI/Scientific_Discovery_Agents_2026/SKILL.md",
-      "last_modified": "2026-05-22T13:57:26.517522+00:00",
-      "body_length": 3076,
+      "last_modified": "2026-12-06T14:15:15.116393+00:00",
+      "body_length": 8581,
       "capabilities": [
         "Workflow",
         "May 2026 Landscape Signals",
+        "Core Capabilities",
+        "PoSyMed deployment and reproducibility",
         "Guardrails",
-        "Output Requirements"
+        "Output Requirements",
+        "References"
       ]
     },
     {
@@ -1387,8 +1390,8 @@
       ],
       "file_path": "Skills/Clinical/Clinical_NLP/SKILL.md",
       "relative_path": "Clinical/Clinical_NLP/SKILL.md",
-      "last_modified": "2026-11-29T16:34:27.165378+00:00",
-      "body_length": 115777,
+      "last_modified": "2026-12-08T02:05:10.076395+00:00",
+      "body_length": 117654,
       "capabilities": [
         "When to Use This Skill",
         "Core Capabilities",
@@ -1658,6 +1661,29 @@
       ]
     },
     {
+      "name": "medlean-formal-care-plan-verification",
+      "description": "Audit oncology care plans against explicit guideline assumptions using a MedLean-informed research workflow for missing prerequisites, mandatory duties, and traceable formal verification.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Clinical/MedleanFormalCarePlanVerification_Agent/SKILL.md",
+      "relative_path": "Clinical/MedleanFormalCarePlanVerification_Agent/SKILL.md",
+      "last_modified": "2026-12-04T14:21:49.533351+00:00",
+      "body_length": 8053,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
       "name": "multimodal-radpath-fusion-agent",
       "description": "AI-powered multimodal diagnostic fusion integrating radiology imaging (CT/MRI/PET), digital pathology (WSI), genomics, and clinical data for comprehensive cancer diagnosis and treatment planning.",
       "tool_type": "",
@@ -1669,8 +1695,8 @@
       ],
       "file_path": "Skills/Clinical/Multimodal_Radpath_Fusion_Agent/SKILL.md",
       "relative_path": "Clinical/Multimodal_Radpath_Fusion_Agent/SKILL.md",
-      "last_modified": "2026-10-10T13:40:11.156930+00:00",
-      "body_length": 7123,
+      "last_modified": "2026-12-08T02:04:11.838562+00:00",
+      "body_length": 8707,
       "capabilities": [
         "When to Use This Skill",
         "Core Capabilities",
@@ -1725,7 +1751,7 @@
       ],
       "file_path": "Skills/Clinical/Oncology/Precision_Oncology_Agent/SKILL.md",
       "relative_path": "Clinical/Oncology/Precision_Oncology_Agent/SKILL.md",
-      "last_modified": "2026-11-30T15:37:34.674993+00:00",
+      "last_modified": "2026-12-01T14:25:49.109489+00:00",
       "body_length": 11290,
       "capabilities": [
         "At-a-Glance",
@@ -1950,8 +1976,31 @@
       ],
       "file_path": "Skills/Clinical/TestTimeKnowledgeClinicalLlm_Agent/SKILL.md",
       "relative_path": "Clinical/TestTimeKnowledgeClinicalLlm_Agent/SKILL.md",
-      "last_modified": "2026-11-29T16:32:40.553978+00:00",
-      "body_length": 26432,
+      "last_modified": "2026-12-08T02:02:55.327553+00:00",
+      "body_length": 31746,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
+      "name": "trial-registry-point-in-time-forecasting",
+      "description": "Reconstruct quarterly clinical trial registry snapshots and evaluate whether revision history improves forecasts of public completion or early-stopping reports without temporal leakage.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Clinical/TrialRegistryPointInTimeForecasting_Agent/SKILL.md",
+      "relative_path": "Clinical/TrialRegistryPointInTimeForecasting_Agent/SKILL.md",
+      "last_modified": "2026-12-05T15:32:40.912694+00:00",
+      "body_length": 9675,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
@@ -3041,6 +3090,30 @@
       ]
     },
     {
+      "name": "physics-verified-molecular-dynamics-optimization",
+      "description": "Compare and optimize GPU molecular dynamics implementations using an independent physics verifier, energy and force agreement, temperature stability, energy conservation, and matched hardware timing.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Drug_Discovery/PhysicsVerifiedMolecularDynamicsOptimization_Agent/SKILL.md",
+      "relative_path": "Drug_Discovery/PhysicsVerifiedMolecularDynamicsOptimization_Agent/SKILL.md",
+      "last_modified": "2026-12-11T02:07:47.258342+00:00",
+      "body_length": 12914,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Fifteen-minute assessment workflow",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
       "name": "protein-structure-prediction",
       "description": "Predicts 3D protein structures from amino acid sequences using ESMFold or AlphaFold3 (mock).",
       "tool_type": "",
@@ -3076,6 +3149,53 @@
       "relative_path": "Drug_Discovery/PyriteProteinLigandPoseRanking_Agent/SKILL.md",
       "last_modified": "2026-11-12T14:40:01.479654+00:00",
       "body_length": 8558,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
+      "name": "reaction-draw-chemical-mechanism-figures",
+      "description": "Draw chemical structures and curved-arrow reaction mechanisms from descriptions, reaction names, images, or papers using reaction-draw, with PNG, SVG, and editable CDXML exports and chemical review.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Drug_Discovery/ReactionDrawChemicalMechanismFigures_Agent/SKILL.md",
+      "relative_path": "Drug_Discovery/ReactionDrawChemicalMechanismFigures_Agent/SKILL.md",
+      "last_modified": "2026-12-12T02:08:22.824553+00:00",
+      "body_length": 10380,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Workflow",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
+      "name": "replix-peptide-replica-exchange",
+      "description": "Plan and assess GPU replica exchange workflows with Replix and ReplixDB for peptide conformations and interactions, including availability checks, sampling diagnostics, and force-field sensitivity.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Drug_Discovery/ReplixPeptideReplicaExchange_Agent/SKILL.md",
+      "relative_path": "Drug_Discovery/ReplixPeptideReplicaExchange_Agent/SKILL.md",
+      "last_modified": "2026-12-12T02:03:45.434417+00:00",
+      "body_length": 9489,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
@@ -17333,6 +17453,29 @@
       ]
     },
     {
+      "name": "biomedical-kg-retrieval-reranking",
+      "description": "Design and audit TRKG-inspired biomedical knowledge graph completion using LLM candidate retrieval, reinforcement reranking, leakage-resistant evaluation, and provenance for hypothesized edges.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/LLM_Research/BiomedicalKgRetrievalReranking_Agent/SKILL.md",
+      "relative_path": "LLM_Research/BiomedicalKgRetrievalReranking_Agent/SKILL.md",
+      "last_modified": "2026-12-06T14:16:21.785159+00:00",
+      "body_length": 9223,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
       "name": "evidence-aware-clinical-rag-evaluation",
       "description": "Evaluate clinical RAG retrieval using evidence-span relevance, overlap-aware chunk mapping, controlled retriever comparisons, and annotation-coverage audits while assessing answer quality separately.",
       "tool_type": "",
@@ -17563,7 +17706,7 @@
       ],
       "file_path": "Skills/MCP_Servers/BiorxivMedrxivMcpSearch_Agent/SKILL.md",
       "relative_path": "MCP_Servers/BiorxivMedrxivMcpSearch_Agent/SKILL.md",
-      "last_modified": "2026-12-01T14:24:26.261495+00:00",
+      "last_modified": "2026-12-01T14:25:49.109489+00:00",
       "body_length": 13025,
       "capabilities": [
         "Overview",
@@ -17614,7 +17757,7 @@
       ],
       "file_path": "Skills/MCP_Servers/GenefoundryBiomedicalMcpRouting_Agent/SKILL.md",
       "relative_path": "MCP_Servers/GenefoundryBiomedicalMcpRouting_Agent/SKILL.md",
-      "last_modified": "2026-12-01T14:25:36.025322+00:00",
+      "last_modified": "2026-12-01T14:25:49.109489+00:00",
       "body_length": 11127,
       "capabilities": [
         "Overview",
@@ -17964,12 +18107,13 @@
       ],
       "file_path": "Skills/Machine_Learning/machine-learning/model-validation/SKILL.md",
       "relative_path": "Machine_Learning/machine-learning/model-validation/SKILL.md",
-      "last_modified": "2026-11-29T16:31:58.270196+00:00",
-      "body_length": 11405,
+      "last_modified": "2026-12-06T14:14:05.531936+00:00",
+      "body_length": 14032,
       "capabilities": [
         "Core Capabilities",
         "Clinical Risk-Prediction Comparison Template",
         "Clinical LLM Safety Evaluation Extension",
+        "Medical LLM Answer-Option Ordering Extension",
         "Why Nested CV Matters",
         "Nested Cross-Validation",
         "Stratified K-Fold",
@@ -19683,6 +19827,29 @@
       ]
     },
     {
+      "name": "medlean-formal-care-plan-verification",
+      "description": "Audit research oncology care plans using MedLean-inspired formal verification, explicit missing evidence, guideline provenance, mandatory-duty checks, and clinician review.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Oncology/MedleanFormalCarePlanVerification_Agent/SKILL.md",
+      "relative_path": "Oncology/MedleanFormalCarePlanVerification_Agent/SKILL.md",
+      "last_modified": "2026-12-05T15:29:39.321875+00:00",
+      "body_length": 6466,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
       "name": "oncology-consult-survival-llm",
       "description": "Predict cancer survival from initial oncology consultation documents using zero-shot or fine-tuned LLM workflows with leakage control and calibrated reporting.",
       "tool_type": "",
@@ -20084,6 +20251,29 @@
       ]
     },
     {
+      "name": "histology-biomarker-prognostic-validation",
+      "description": "Evaluate quantitative H&E biomarkers across cancer types using patient-level aggregation, adjusted survival analysis, multiplicity control, and independent validation, informed by the HETA TCGA study.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Pathology_AI/HistologyBiomarkerPrognosticValidation_Agent/SKILL.md",
+      "relative_path": "Pathology_AI/HistologyBiomarkerPrognosticValidation_Agent/SKILL.md",
+      "last_modified": "2026-12-09T02:05:53.284416+00:00",
+      "body_length": 10783,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
       "name": "histology-foundation-model-tta-audit",
       "description": "Audit whether eight-view geometric TTA improves histology foundation model inference using patient-separated comparisons of prediction quality, uncertainty, and cost at patch and slide levels.",
       "tool_type": "",
@@ -20126,6 +20316,29 @@
         "Benchmark Caution: LLM-Based DDI Checks",
         "Workflow",
         "Example Usage",
+        "References"
+      ]
+    },
+    {
+      "name": "pre-confirmation-pharmacovigilance-evaluation",
+      "description": "Evaluate pharmacovigilance signals using reporting cohorts frozen before label confirmation, consistent temporal comparisons, and traceable candidate provenance.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Pharma/PreConfirmationPharmacovigilanceEvaluation_Agent/SKILL.md",
+      "relative_path": "Pharma/PreConfirmationPharmacovigilanceEvaluation_Agent/SKILL.md",
+      "last_modified": "2026-12-09T02:08:03.562295+00:00",
+      "body_length": 8249,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
         "References"
       ]
     },
@@ -20962,6 +21175,29 @@
         "Related Skills",
         "Implementation Notes",
         "Author"
+      ]
+    },
+    {
+      "name": "protein-variant-effects-evolutionary-tuning",
+      "description": "Prepare and evaluate protein substitution and indel datasets using permuted evolutionary tuning of ProtT5, with verified implementation access and leakage-aware DMS comparisons.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Protein_Science/ProteinVariantEffectsEvolutionaryTuning_Agent/SKILL.md",
+      "relative_path": "Protein_Science/ProteinVariantEffectsEvolutionaryTuning_Agent/SKILL.md",
+      "last_modified": "2026-12-03T14:50:11.808854+00:00",
+      "body_length": 9817,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
       ]
     },
     {
@@ -31029,6 +31265,29 @@
       ]
     },
     {
+      "name": "spatial-omics-state-abundance-causal-analysis",
+      "description": "Separate neighboring-cell state and cell-type replacement associations in spatial omics using buffered cross-fitting, spatial uncertainty, overlap checks, and contamination controls.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Spatial_Omics/SpatialOmicsStateAbundanceCausalAnalysis_Agent/SKILL.md",
+      "relative_path": "Spatial_Omics/SpatialOmicsStateAbundanceCausalAnalysis_Agent/SKILL.md",
+      "last_modified": "2026-12-09T02:06:59.949354+00:00",
+      "body_length": 8923,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
       "name": "voice-histology-transcriptome-prediction",
       "description": "Prepare H&E images for VOICE single-cell transcriptome prediction, verify model access and spatial alignment, and evaluate predicted expression against held-out measurements.",
       "tool_type": "",
@@ -32038,6 +32297,29 @@
       "relative_path": "Transcriptomics/LineageContextCellDynamics_Agent/SKILL.md",
       "last_modified": "2026-10-30T13:37:26.380994+00:00",
       "body_length": 9882,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
+      "name": "retrieval-based-single-cell-perturbation-benchmarking",
+      "description": "Reproduce retrieval-based single-cell perturbation prediction, audit response-bank leakage, and benchmark unseen perturbations and context transfer against mean and foundation-model baselines.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Transcriptomics/RetrievalBasedSingleCellPerturbationBenchmarking_Agent/SKILL.md",
+      "relative_path": "Transcriptomics/RetrievalBasedSingleCellPerturbationBenchmarking_Agent/SKILL.md",
+      "last_modified": "2026-12-03T14:52:48.933930+00:00",
+      "body_length": 12492,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
