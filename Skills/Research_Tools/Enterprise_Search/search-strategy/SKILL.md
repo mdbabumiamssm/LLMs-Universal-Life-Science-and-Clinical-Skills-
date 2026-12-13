@@ -82,6 +82,7 @@ For each available source, create one or more targeted queries:
 - Conceptual questions ("What do we think about...")
 - Questions where exact keywords are unknown
 - Exploratory queries
+- Research questions with varied or unfamiliar terminology. When available, use Consensus MCP to search in natural language alongside structured PubMed and Europe PMC searches. Record each source’s exact search terms and retrieval date. Deduplicate results by DOI or PMID and verify candidate claims against the primary publications. For systematic reviews, treat semantic discovery as supplementary and document coverage gaps and any limits on results retrieved.
 
 **Prefer keyword search** for:
 - Known terms, project names, acronyms
@@ -243,5 +244,9 @@ Always execute searches across sources in parallel, never sequentially. The tota
 [Synthesized answer]
 ```
 
+
+## References
+
+- [Consensus MCP](https://github.com/Consensus-NLP/consensus-mcp)
 
 <!-- AUTHOR_SIGNATURE: 9a7f3c2e-MD-BABU-MIA-2026-MSSM-SECURE -->

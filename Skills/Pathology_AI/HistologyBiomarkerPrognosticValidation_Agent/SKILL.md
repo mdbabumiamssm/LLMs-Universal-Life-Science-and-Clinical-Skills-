@@ -77,6 +77,9 @@ Evaluate whether quantitative H&E biomarkers add prognostic information beyond c
 8. **Deliver a bounded, reproducible research result.**
    Within 15 minutes, use supplied feature tables to produce an auditable analysis or a clearly marked readiness/blocker report. Whole-slide inference, cohort acquisition, and full external validation may exceed this budget; do not imply their completion. Record data versions, extraction system version, source version, software versions, seeds, partition identifiers, model formulas, and deviations. Check unique patient rows, nonnegative durations, valid event codes, finite biomarkers, positive denominators, disjoint partitions, and reconciliation of exclusions before calling an analysis complete. Clinical-use claims require evidence beyond this workflow.
 
+9. **Apply the PUMA challenge case study to spatial immune-cell biomarkers in advanced melanoma.**
+   Predefine clinical endpoints and how to aggregate spatial measurements across regions and slides into one value per biomarker per patient. Adjust for available clinical covariates and control multiple testing across immune-cell subsets, spatial measures, and endpoints. Repeat the analysis after varying cell labels and segmentation boundaries within plausible error ranges. Report how effect estimates change. A prognostic association observed only in patients receiving immune checkpoint inhibitors cannot establish treatment-specific predictive value. To assess differential benefit, test a treatment-by-biomarker interaction using an appropriate comparator group.
+
 ## Inputs / Outputs
 
 **Inputs**
@@ -101,3 +104,4 @@ Evaluate whether quantitative H&E biomarkers add prognostic information beyond c
 - [Towards Standardizing H&E Biomarkers with AI: A Pan-Cancer Validation of Prognostic Value in TCGA with HETA — arXiv:2612.11642v1](http://arxiv.org/abs/2612.11642v1). Source finding and research motivation.
 - [Versioned full text and methodological appendices](https://arxiv.org/html/2612.11642v1). Verify operational definitions and analysis choices before implementation.
 - [HETA biomarker analysis repository](https://github.com/aignostics/heta-biomarkers). Repository linked by the paper; inspect availability, version, and dependencies before use.
+- [PUMA challenge on spatial immune-cell distributions and clinical outcomes in advanced melanoma (PMID 42777602)](https://pubmed.ncbi.nlm.nih.gov/42777602/).

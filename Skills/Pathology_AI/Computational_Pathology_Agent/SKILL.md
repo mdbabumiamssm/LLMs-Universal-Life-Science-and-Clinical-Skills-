@@ -54,6 +54,7 @@ This agent specializes in the analysis of Whole Slide Images (WSIs) for digital 
 9.  **Non-Tumor/Low-Magnification dMMR Protocols:** When planning colorectal cancer dMMR prediction, explicitly define tile selection for low-magnification fields and annotated tumor, stroma, and other non-tumor regions; produce region-level attribution maps or summaries; run tumor-versus-stroma and tumor-versus-non-tumor ablations; and validate predictions against molecular MMR status.
 10. **CRC dMMR Slide-Level Sampling and Controls:** For colorectal cancer dMMR prediction, predefine slide-level sampling across tumor, non-tumor, and low-magnification regions; apply tissue-quality controls for background, folds, blur, necrosis, artifacts, and insufficient tissue; guard against patient, site, scanner, duplicate-slide, annotation, and molecular/IHC metadata leakage; and validate model outputs against molecular or IHC mismatch-repair status.
 11. **Whole-Slide dMMR Context and Interpretability:** For colorectal histopathology biomarker prediction, treat whole-slide context as part of the modeling question: include low-magnification and non-tumor regions when justified by the protocol, preserve region and magnification provenance through slide-level aggregation, enforce leakage controls before training, require external validation for deployment-oriented claims, and provide interpretable region-level evidence for pathology review.
+12. **COSAS 2024 Domain Generalization:** Evaluate adenocarcinoma segmentation in separate cross-organ and cross-scanner tests, withholding test organs or scanners from training and validation. Assign each patient to one partition before tiling. Audit slide IDs, duplicate scans, and tile provenance to ensure no slide spans partitions. Apply the same annotation label mapping, mask rasterization, and exclusion rules across domains. Document resolution, resampling, tile size, tissue filtering, and stain normalization. Fit any learned preprocessing on training data alone. Report overlap and boundary metrics (for example, Dice and 95th-percentile Hausdorff distance in micrometers) for each organ and scanner acquisition domain.
 
 ## Usage
 ```python
@@ -77,5 +78,6 @@ path_agent.extract_patches(patch_size=256, level=1)
 
 ## References
 *   PubMed PMID 41875848: dMMR prediction from colorectal cancer histopathology: Leveraging non-tumor and low-magnification regions. https://pubmed.ncbi.nlm.nih.gov/41875848/
+*   PubMed PMID 43014079: The COSAS 2024 challenge: Cross-Organ and Cross-Scanner Adenocarcinoma Segmentation for domain generalization in computational pathology. https://pubmed.ncbi.nlm.nih.gov/43014079/
 
 <!-- AUTHOR_SIGNATURE: 9a7f3c2e-MD-BABU-MIA-2026-MSSM-SECURE -->

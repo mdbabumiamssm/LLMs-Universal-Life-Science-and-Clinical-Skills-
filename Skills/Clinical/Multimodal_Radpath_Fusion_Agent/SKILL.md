@@ -51,6 +51,8 @@ The **Multimodal Radpath Fusion Agent** integrates diverse clinical data sources
 
 8. **Conflict-Aware Breast Cancer Decision Support (BreastAID)**: Use BreastAID as a reported feasibility example for discordant or incomplete imaging, pathology, and clinical evidence. The available abstract describes modality-specific perception, a central evidence memory, symbolic guideline constraints, and constrained LLM-assisted arbitration producing structured conflict explanations and evidence summaries to support auditability. The exact conflict representation and conclusion-audit procedure were not verified from full text or a matching implementation; do not infer an evidence schema or reproducible audit protocol. Evaluation used a synthetic reasoning benchmark aligning evidence across patients (conflict-case accuracy 0.921, unsupported reasoning error rate 0.100, conflict-detection F1 0.904) and three retrospective institutional cohorts (diagnostic accuracies 93.2%, 95.3%, 89.4%), with conventional fusion and structured-evidence LLM comparators. Treat these as feasibility and reasoning-reliability findings, requiring prospective patient-level multimodal and clinical-workflow validation before deployment. See the BreastAID reference and abstract mirror below.
 
+9. **Auditable Evidence Reconciliation** — Apply the BreastAID case study to document agreement, contradictions, and evidence gaps before fusion using the local workflow below.
+
 ## Supported Modalities
 
 | Modality | Data Type | Features Extracted |
@@ -89,6 +91,21 @@ The **Multimodal Radpath Fusion Agent** integrates diverse clinical data sources
 6. **Prediction**: Diagnosis, response, survival prediction.
 
 7. **Output**: Integrated report with explanations.
+
+### Evidence reconciliation before fusion
+
+Use this local reporting template for the BreastAID case study. Assign each finding a row ID and record the lesion and assessment date.
+
+| Row ID | Modality | Availability | Finding or gap | Source location |
+|--------|----------|--------------|----------------|-----------------|
+| R1 | Radiology | Present / missing / unusable | Imaging assessment | Study ID and series or report section |
+| P1 | Pathology | Present / missing / unusable | Tissue diagnosis | Specimen ID and slide or report section |
+| G1 | Genomics | Present / missing / unusable | Assay result | Sample ID and assay report |
+| C1 | Clinical | Present / missing / unusable | History or examination | Dated note and section |
+
+* Compare findings addressing the same question, lesion, and time point. Flag incompatible conclusions as discordant and cite both row IDs. Classify agreement as concordant. If fewer than two modalities are comparable, mark agreement as indeterminate.
+* Record missing or unusable evidence as unknown, never as a negative finding. Link each conclusion to supporting and conflicting rows and explain how each conflict was resolved or why it remains open.
+* Abstain from the affected conclusion if essential evidence is unavailable, source alignment is uncertain, or an unresolved contradiction could change the decision. Send the table and specific question to the relevant radiologist, pathologist, or multidisciplinary tumor board for review.
 
 ## Example Usage
 
@@ -209,9 +226,11 @@ python3 Skills/Clinical/Multimodal_Radpath_Fusion_Agent/multimodal_fusion.py \
 | Prediction Confidence | >0.6 | Report with confidence |
 | Calibration | ECE <0.1 | Trust probabilities |
 
+Evaluate concordant and discordant cases separately using their pre-fusion classifications. For each group, report case counts, accuracy against an expert reference among answered cases, and the fraction of all cases in which the agent abstained. Report indeterminate cases separately.
+
 ## Author
 
-AI Group - Biomedical AI Platform
+MD BABU MIA
 
 ## References
 

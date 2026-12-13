@@ -55,6 +55,8 @@ The **scFoundation Model Agent** provides a unified interface to leverage state-
 
 10. **Phenotype-Associated Subpopulation Identification**: Zhao et al. (*BMC Biol*, Apr 2026, PMID 42050525) describe a workflow combining transfer learning from single-cell foundation models with statistical ensemble learning to identify phenotype-associated cell subpopulations. Use foundation-model embeddings as the transfer substrate when phenotype signal may reflect cell states within or across standard clusters; validate candidates through ensemble stability/resampling and explicit phenotype-association checks rather than treating Leiden/UMAP clusters alone as phenotype-linked discoveries.
 
+11. **Label-efficient clustering with scREFINE**. scREFINE refines frozen scGPT embeddings for single-cell RNA-seq clustering. At each fixed training annotation budget, compare unchanged embeddings with refined representations using the same held-out donors, clustering settings, and multiple matched random seeds. To prevent annotation leakage, use held-out donor labels only for scoring, excluding them from refinement and tuning. Report adjusted Rand index (ARI) and normalized mutual information (NMI) across seeds, along with runtime and peak memory for each approach, including refinement costs.
+
 ## Supported Foundation Models
 
 | Model | Parameters | Training Data | Strengths |
@@ -235,6 +237,7 @@ AI Group - Biomedical AI Platform
 - cantinilab. scPRINT-2: next-gen single-cell foundation model. GitHub, 2026 Apr 29. https://github.com/cantinilab/scPRINT-2
 - Arc Institute. Stack: single-cell foundation model with in-context learning at inference time. GitHub, 2026 Apr 28. https://github.com/ArcInstitute/stack
 - Zhao Y, Pan X, Luo Z, Liu Q. Single-cell phenotype-associated subpopulation identification via transfer foundation model and statistical ensemble learning. *BMC Biol*, 2026 Apr 29. https://pubmed.ncbi.nlm.nih.gov/42050525/
+- Sadik S, Liu Y, Hasan MM, Shorna SJ, Guan S. scREFINE: Label-efficient refinement of frozen scGPT embeddings for single-cell RNA-seq clustering. *Comput Biol Chem*, 2027 Feb. https://pubmed.ncbi.nlm.nih.gov/43025064/
 
 
 <!-- AUTHOR_SIGNATURE: 9a7f3c2e-MD-BABU-MIA-2026-MSSM-SECURE -->

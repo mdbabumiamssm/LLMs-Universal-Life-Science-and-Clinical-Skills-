@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-12T02:08:32.995537+00:00",
+  "generated_at": "2026-12-13T02:11:33.308814+00:00",
   "generator": "ARTIFICIALINTELLIGENCEGROUP-pipeline v1.0",
-  "total_skills": 1277,
+  "total_skills": 1280,
   "total_errors": 16,
   "skills": [
     {
@@ -1390,8 +1390,8 @@
       ],
       "file_path": "Skills/Clinical/Clinical_NLP/SKILL.md",
       "relative_path": "Clinical/Clinical_NLP/SKILL.md",
-      "last_modified": "2026-12-08T02:05:10.076395+00:00",
-      "body_length": 117654,
+      "last_modified": "2026-12-13T02:05:33.200338+00:00",
+      "body_length": 118503,
       "capabilities": [
         "When to Use This Skill",
         "Core Capabilities",
@@ -1492,14 +1492,15 @@
       ],
       "file_path": "Skills/Clinical/Digital_Twin_Clinical_Agent/SKILL.md",
       "relative_path": "Clinical/Digital_Twin_Clinical_Agent/SKILL.md",
-      "last_modified": "2026-02-26T15:10:19.028820+00:00",
-      "body_length": 7209,
+      "last_modified": "2026-12-13T02:02:40.212552+00:00",
+      "body_length": 8582,
       "capabilities": [
         "When to Use This Skill",
         "Core Capabilities",
         "Digital Twin Components",
         "Clinical Applications",
         "Workflow",
+        "Exploratory Surgical Cohort Simulation",
         "Example Usage",
         "Input Requirements",
         "Output Components",
@@ -1513,7 +1514,8 @@
         "Limitations",
         "Special Considerations",
         "Future Directions",
-        "Author"
+        "Author",
+        "References"
       ]
     },
     {
@@ -1684,6 +1686,29 @@
       ]
     },
     {
+      "name": "multilingual-clinical-text-deidentification",
+      "description": "De-identify Spanish and Catalan clinical notes and evaluate identifier recall, residual disclosure risk, and preservation of clinical meaning before human review.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Clinical/MultilingualClinicalTextDeidentification_Agent/SKILL.md",
+      "relative_path": "Clinical/MultilingualClinicalTextDeidentification_Agent/SKILL.md",
+      "last_modified": "2026-12-13T02:03:08.951336+00:00",
+      "body_length": 5745,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
       "name": "multimodal-radpath-fusion-agent",
       "description": "AI-powered multimodal diagnostic fusion integrating radiology imaging (CT/MRI/PET), digital pathology (WSI), genomics, and clinical data for comprehensive cancer diagnosis and treatment planning.",
       "tool_type": "",
@@ -1695,14 +1720,15 @@
       ],
       "file_path": "Skills/Clinical/Multimodal_Radpath_Fusion_Agent/SKILL.md",
       "relative_path": "Clinical/Multimodal_Radpath_Fusion_Agent/SKILL.md",
-      "last_modified": "2026-12-08T02:04:11.838562+00:00",
-      "body_length": 8707,
+      "last_modified": "2026-12-13T02:05:06.131147+00:00",
+      "body_length": 10634,
       "capabilities": [
         "When to Use This Skill",
         "Core Capabilities",
         "Supported Modalities",
         "Fusion Architectures",
         "Workflow",
+        "Evidence reconciliation before fusion",
         "Example Usage",
         "Output Components",
         "Clinical Applications",
@@ -1976,8 +2002,8 @@
       ],
       "file_path": "Skills/Clinical/TestTimeKnowledgeClinicalLlm_Agent/SKILL.md",
       "relative_path": "Clinical/TestTimeKnowledgeClinicalLlm_Agent/SKILL.md",
-      "last_modified": "2026-12-08T02:02:55.327553+00:00",
-      "body_length": 31746,
+      "last_modified": "2026-12-13T02:03:38.205323+00:00",
+      "body_length": 32881,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
@@ -3170,7 +3196,7 @@
       ],
       "file_path": "Skills/Drug_Discovery/ReactionDrawChemicalMechanismFigures_Agent/SKILL.md",
       "relative_path": "Drug_Discovery/ReactionDrawChemicalMechanismFigures_Agent/SKILL.md",
-      "last_modified": "2026-12-12T02:08:22.824553+00:00",
+      "last_modified": "2026-12-12T02:08:41.786604+00:00",
       "body_length": 10380,
       "capabilities": [
         "Overview",
@@ -3194,7 +3220,7 @@
       ],
       "file_path": "Skills/Drug_Discovery/ReplixPeptideReplicaExchange_Agent/SKILL.md",
       "relative_path": "Drug_Discovery/ReplixPeptideReplicaExchange_Agent/SKILL.md",
-      "last_modified": "2026-12-12T02:03:45.434417+00:00",
+      "last_modified": "2026-12-12T02:08:41.786604+00:00",
       "body_length": 9489,
       "capabilities": [
         "Overview",
@@ -15346,8 +15372,8 @@
       ],
       "file_path": "Skills/Genomics/scFoundation_Model_Agent/SKILL.md",
       "relative_path": "Genomics/scFoundation_Model_Agent/SKILL.md",
-      "last_modified": "2026-05-03T15:04:37.340153+00:00",
-      "body_length": 10186,
+      "last_modified": "2026-12-13T02:05:54.937070+00:00",
+      "body_length": 11008,
       "capabilities": [
         "When to Use This Skill",
         "Core Capabilities",
@@ -20217,8 +20243,8 @@
       ],
       "file_path": "Skills/Pathology_AI/Computational_Pathology_Agent/SKILL.md",
       "relative_path": "Pathology_AI/Computational_Pathology_Agent/SKILL.md",
-      "last_modified": "2026-05-13T10:43:13.812873+00:00",
-      "body_length": 4359,
+      "last_modified": "2026-12-13T02:06:18.060925+00:00",
+      "body_length": 5297,
       "capabilities": [
         "Overview",
         "Capabilities",
@@ -20263,8 +20289,8 @@
       ],
       "file_path": "Skills/Pathology_AI/HistologyBiomarkerPrognosticValidation_Agent/SKILL.md",
       "relative_path": "Pathology_AI/HistologyBiomarkerPrognosticValidation_Agent/SKILL.md",
-      "last_modified": "2026-12-09T02:05:53.284416+00:00",
-      "body_length": 10783,
+      "last_modified": "2026-12-13T02:07:28.431364+00:00",
+      "body_length": 11713,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
@@ -20288,6 +20314,52 @@
       "relative_path": "Pathology_AI/HistologyFoundationModelTtaAudit_Agent/SKILL.md",
       "last_modified": "2026-11-17T16:13:02.763575+00:00",
       "body_length": 10603,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
+      "name": "ordinal-pathology-grading-calibration",
+      "description": "Fit ordinal Gaussian processes to pathology foundation model embeddings or scores and evaluate Gleason grade agreement, uncertainty, and probability calibration across patient-separated cohorts.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Pathology_AI/OrdinalPathologyGradingCalibration_Agent/SKILL.md",
+      "relative_path": "Pathology_AI/OrdinalPathologyGradingCalibration_Agent/SKILL.md",
+      "last_modified": "2026-12-13T02:06:56.365973+00:00",
+      "body_length": 6307,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
+      "name": "drug-label-trial-literature-evidence-reconciliation",
+      "description": "Reconcile US and UK drug label claims with ClinicalTrials.gov records and PubMed or Europe PMC publications, documenting product matches, source versions, and discrepancies for expert review.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Pharma/DrugLabelTrialLiteratureEvidenceReconciliation_Agent/SKILL.md",
+      "relative_path": "Pharma/DrugLabelTrialLiteratureEvidenceReconciliation_Agent/SKILL.md",
+      "last_modified": "2026-12-13T02:10:48.294615+00:00",
+      "body_length": 5228,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
@@ -28957,8 +29029,8 @@
       ],
       "file_path": "Skills/Research_Tools/Enterprise_Search/search-strategy/SKILL.md",
       "relative_path": "Research_Tools/Enterprise_Search/search-strategy/SKILL.md",
-      "last_modified": "2026-02-26T15:10:19.343819+00:00",
-      "body_length": 7269,
+      "last_modified": "2026-12-13T02:10:18.418559+00:00",
+      "body_length": 7815,
       "capabilities": [
         "The Goal",
         "Query Decomposition",
@@ -28975,7 +29047,8 @@
         "Handling Ambiguity",
         "Fallback Strategies",
         "Query Broadening",
-        "Parallel Execution"
+        "Parallel Execution",
+        "References"
       ]
     },
     {

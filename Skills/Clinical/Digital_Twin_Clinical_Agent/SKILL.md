@@ -47,6 +47,8 @@ The **Digital Twin Clinical Agent** creates AI-powered virtual replicas of indiv
 
 6. **Trial Design Optimization**: Reduce sample sizes, improve power.
 
+7. **Synthetic Surgical Cohorts** — Generate simulated records from published aggregate statistics for exploratory analyses.
+
 ## Digital Twin Components
 
 | Component | Data Sources | Models |
@@ -82,6 +84,15 @@ The **Digital Twin Clinical Agent** creates AI-powered virtual replicas of indiv
 6. **Prediction**: Generate outcome forecasts.
 
 7. **Output**: Digital twin model, predictions, uncertainties.
+
+### Exploratory Surgical Cohort Simulation
+
+1. Extract cohort size, variable definitions, denominators, and reported marginal statistics. Document each assumed distribution, its parameters, and plausible bounds.
+2. Label each generated record **simulated** and keep it separate from observed patient data. Preserve reported marginal counts, proportions, and summary statistics. Check each run against published values and report discrepancies.
+3. Treat unreported correlations as unknown. Test plausible alternatives and repeat generation within each scenario. Report run-to-run variability separately from differences across correlation assumptions.
+4. Compare simulated outcomes with independent aggregate outcomes excluded from generation and calibration. Match outcome definitions and follow-up periods. Report discrepancies and flag unavailable validation data.
+
+Limit conclusions to exploratory simulations supported by these checks. Do not use simulated records to infer individual patient histories, establish treatment effects, or guide clinical care.
 
 ## Example Usage
 
@@ -226,3 +237,7 @@ AI Group - Biomedical AI Platform
 
 
 <!-- AUTHOR_SIGNATURE: 9a7f3c2e-MD-BABU-MIA-2026-MSSM-SECURE -->
+
+## References
+
+* [Generation of Synthetic Surgical Cohorts From Published Aggregate Data Using a Large Language Model: A Preliminary Study](https://pubmed.ncbi.nlm.nih.gov/43177865/)

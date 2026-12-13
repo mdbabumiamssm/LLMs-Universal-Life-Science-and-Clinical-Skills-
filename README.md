@@ -183,7 +183,7 @@ Copyright (c) 2026 MD BABU MIA, PhD. Open-source components are provided under t
 
 <!-- BEGIN: PIPELINE_INDEX -->
 
-_Auto-generated index. 1277 skills across 57 categories. Last refresh: 2026-12-12T02:08:32.995537+00:00._
+_Auto-generated index. 1280 skills across 57 categories. Last refresh: 2026-12-13T02:11:33.308814+00:00._
 
 ### 3D_Genomics (8)
 
@@ -239,7 +239,7 @@ _Auto-generated index. 1277 skills across 57 categories. Last refresh: 2026-12-1
 - **regulatory-drafting** — Regulatory Drafting agent for healthcare workflows.
 - **research-literature** — Research Literature agent for healthcare workflows.
 
-### Clinical (46)
+### Clinical (47)
 
 - **ai-safety-auditor** — Validates clinical AI outputs for safety, bias, and hallucination risks before delivery to end-users or clinicians.
 - **autonomous-oncology-agent** — Precision Oncology
@@ -271,6 +271,7 @@ _Auto-generated index. 1277 skills across 57 categories. Last refresh: 2026-12-1
 - **medlean-formal-care-plan-verification** — Audit oncology care plans against explicit guideline assumptions using a MedLean-informed research workflow for missing prerequisites, ma...
 - **medsam2-3d-segmentation** — Operate MedSAM2 for promptable segmentation of 3D medical images and medical videos, including CT lesion propagation, MRI volumes, RECIST...
 - **monai-medical-imaging** — Build reproducible healthcare imaging pipelines with Project MONAI for DICOM, NIfTI, pathology, and multidimensional imaging tasks includ...
+- **multilingual-clinical-text-deidentification** — De-identify Spanish and Catalan clinical notes and evaluate identifier recall, residual disclosure risk, and preservation of clinical mea...
 - **multimodal-medical-imaging** — Analyzes medical images (X-ray, MRI, CT) using multimodal LLMs to identify anomalies and generate reports.
 - **multimodal-radpath-fusion-agent** — AI-powered multimodal diagnostic fusion integrating radiology imaging (CT/MRI/PET), digital pathology (WSI), genomics, and clinical data ...
 - **ophthalmology-llm-safety-evaluation** — Evaluate ophthalmology LLM answers to CME or board-style questions for correctness, omissions, harm risk, guideline consistency, and clin...
@@ -741,17 +742,19 @@ _Auto-generated index. 1277 skills across 57 categories. Last refresh: 2026-12-1
 - **tumor-heterogeneity-agent** — AI-powered intratumor heterogeneity analysis for clonal architecture reconstruction, subclonal evolution tracking, and therapy resistance...
 - **tumor-mutational-burden-agent** — Calculates and harmonizes Tumor Mutational Burden (TMB) across platforms to predict immunotherapy response.
 
-### Pathology_AI (5)
+### Pathology_AI (6)
 
 - **bioscore-pathology-foundation-model-evaluation** — Evaluate biological representations in pathology image encoders using BioScore, sparse features, and spatial transcriptomic cell-identity...
 - **computational-pathology-agent** — Analyze Whole Slide Images (WSI) for digital pathology, including tissue segmentation, feature extraction, and biomarker model planning.
 - **dmmr-crc-histopathology-agent** — Predict and validate colorectal cancer dMMR signals from H&E histopathology, including non-tumor and low-magnification WSI regions.
 - **histology-biomarker-prognostic-validation** — Evaluate quantitative H&E biomarkers across cancer types using patient-level aggregation, adjusted survival analysis, multiplicity contro...
 - **histology-foundation-model-tta-audit** — Audit whether eight-view geometric TTA improves histology foundation model inference using patient-separated comparisons of prediction qu...
+- **ordinal-pathology-grading-calibration** — Fit ordinal Gaussian processes to pathology foundation model embeddings or scores and evaluate Gleason grade agreement, uncertainty, and ...
 
-### Pharma (4)
+### Pharma (5)
 
 - **drug-interaction-checker** — Checks for potential drug-drug interactions (DDIs) between a list of medications.
+- **drug-label-trial-literature-evidence-reconciliation** — Reconcile US and UK drug label claims with ClinicalTrials.gov records and PubMed or Europe PMC publications, documenting product matches,...
 - **pre-confirmation-pharmacovigilance-evaluation** — Evaluate pharmacovigilance signals using reporting cohorts frozen before label confirmation, consistent temporal comparisons, and traceab...
 - **regulatory-drafter** — Automates the drafting of regulatory documents (e.g., FDA CTD sections) with citation management and audit trails.
 - **trigger-first-adverse-drug-reaction-surveillance** — Prepare trigger-based adverse drug reaction surveillance with provenance-linked medication and event extraction, temporal review, pharmac...
