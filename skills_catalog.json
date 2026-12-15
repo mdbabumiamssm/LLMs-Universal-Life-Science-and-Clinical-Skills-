@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T02:11:33.308814+00:00",
+  "generated_at": "2026-12-15T02:13:45.046821+00:00",
   "generator": "ARTIFICIALINTELLIGENCEGROUP-pipeline v1.0",
   "total_skills": 1280,
   "total_errors": 16,
@@ -1390,7 +1390,7 @@
       ],
       "file_path": "Skills/Clinical/Clinical_NLP/SKILL.md",
       "relative_path": "Clinical/Clinical_NLP/SKILL.md",
-      "last_modified": "2026-12-13T02:05:33.200338+00:00",
+      "last_modified": "2026-12-13T02:11:41.442535+00:00",
       "body_length": 118503,
       "capabilities": [
         "When to Use This Skill",
@@ -1492,7 +1492,7 @@
       ],
       "file_path": "Skills/Clinical/Digital_Twin_Clinical_Agent/SKILL.md",
       "relative_path": "Clinical/Digital_Twin_Clinical_Agent/SKILL.md",
-      "last_modified": "2026-12-13T02:02:40.212552+00:00",
+      "last_modified": "2026-12-13T02:11:41.442535+00:00",
       "body_length": 8582,
       "capabilities": [
         "When to Use This Skill",
@@ -1698,7 +1698,7 @@
       ],
       "file_path": "Skills/Clinical/MultilingualClinicalTextDeidentification_Agent/SKILL.md",
       "relative_path": "Clinical/MultilingualClinicalTextDeidentification_Agent/SKILL.md",
-      "last_modified": "2026-12-13T02:03:08.951336+00:00",
+      "last_modified": "2026-12-13T02:11:41.442535+00:00",
       "body_length": 5745,
       "capabilities": [
         "Overview",
@@ -1720,7 +1720,7 @@
       ],
       "file_path": "Skills/Clinical/Multimodal_Radpath_Fusion_Agent/SKILL.md",
       "relative_path": "Clinical/Multimodal_Radpath_Fusion_Agent/SKILL.md",
-      "last_modified": "2026-12-13T02:05:06.131147+00:00",
+      "last_modified": "2026-12-13T02:11:41.442535+00:00",
       "body_length": 10634,
       "capabilities": [
         "When to Use This Skill",
@@ -2002,7 +2002,7 @@
       ],
       "file_path": "Skills/Clinical/TestTimeKnowledgeClinicalLlm_Agent/SKILL.md",
       "relative_path": "Clinical/TestTimeKnowledgeClinicalLlm_Agent/SKILL.md",
-      "last_modified": "2026-12-13T02:03:38.205323+00:00",
+      "last_modified": "2026-12-13T02:11:41.442535+00:00",
       "body_length": 32881,
       "capabilities": [
         "Overview",
@@ -15372,7 +15372,7 @@
       ],
       "file_path": "Skills/Genomics/scFoundation_Model_Agent/SKILL.md",
       "relative_path": "Genomics/scFoundation_Model_Agent/SKILL.md",
-      "last_modified": "2026-12-13T02:05:54.937070+00:00",
+      "last_modified": "2026-12-13T02:11:41.442535+00:00",
       "body_length": 11008,
       "capabilities": [
         "When to Use This Skill",
@@ -20243,7 +20243,7 @@
       ],
       "file_path": "Skills/Pathology_AI/Computational_Pathology_Agent/SKILL.md",
       "relative_path": "Pathology_AI/Computational_Pathology_Agent/SKILL.md",
-      "last_modified": "2026-12-13T02:06:18.060925+00:00",
+      "last_modified": "2026-12-13T02:11:41.442535+00:00",
       "body_length": 5297,
       "capabilities": [
         "Overview",
@@ -20289,7 +20289,7 @@
       ],
       "file_path": "Skills/Pathology_AI/HistologyBiomarkerPrognosticValidation_Agent/SKILL.md",
       "relative_path": "Pathology_AI/HistologyBiomarkerPrognosticValidation_Agent/SKILL.md",
-      "last_modified": "2026-12-13T02:07:28.431364+00:00",
+      "last_modified": "2026-12-13T02:11:41.442535+00:00",
       "body_length": 11713,
       "capabilities": [
         "Overview",
@@ -20335,7 +20335,7 @@
       ],
       "file_path": "Skills/Pathology_AI/OrdinalPathologyGradingCalibration_Agent/SKILL.md",
       "relative_path": "Pathology_AI/OrdinalPathologyGradingCalibration_Agent/SKILL.md",
-      "last_modified": "2026-12-13T02:06:56.365973+00:00",
+      "last_modified": "2026-12-13T02:11:41.451535+00:00",
       "body_length": 6307,
       "capabilities": [
         "Overview",
@@ -20358,7 +20358,7 @@
       ],
       "file_path": "Skills/Pharma/DrugLabelTrialLiteratureEvidenceReconciliation_Agent/SKILL.md",
       "relative_path": "Pharma/DrugLabelTrialLiteratureEvidenceReconciliation_Agent/SKILL.md",
-      "last_modified": "2026-12-13T02:10:48.294615+00:00",
+      "last_modified": "2026-12-13T02:11:41.451535+00:00",
       "body_length": 5228,
       "capabilities": [
         "Overview",
@@ -29029,7 +29029,7 @@
       ],
       "file_path": "Skills/Research_Tools/Enterprise_Search/search-strategy/SKILL.md",
       "relative_path": "Research_Tools/Enterprise_Search/search-strategy/SKILL.md",
-      "last_modified": "2026-12-13T02:10:18.418559+00:00",
+      "last_modified": "2026-12-13T02:11:41.451535+00:00",
       "body_length": 7815,
       "capabilities": [
         "The Goal",
