@@ -183,7 +183,7 @@ Copyright (c) 2026 MD BABU MIA, PhD. Open-source components are provided under t
 
 <!-- BEGIN: PIPELINE_INDEX -->
 
-_Auto-generated index. 1285 skills across 57 categories. Last refresh: 2026-12-17T02:14:51.824477+00:00._
+_Auto-generated index. 1288 skills across 58 categories. Last refresh: 2026-12-18T02:24:32.426299+00:00._
 
 ### 3D_Genomics (8)
 
@@ -240,8 +240,9 @@ _Auto-generated index. 1285 skills across 57 categories. Last refresh: 2026-12-1
 - **regulatory-drafting** — Regulatory Drafting agent for healthcare workflows.
 - **research-literature** — Research Literature agent for healthcare workflows.
 
-### Clinical (48)
+### Clinical (49)
 
+- **agentic-target-trial-emulation** — Turn a clinical treatment comparison and outcome into an investigator-reviewed target trial protocol, then run and validate a reproducibl...
 - **ai-safety-auditor** — Validates clinical AI outputs for safety, bias, and hallucination risks before delivery to end-users or clinicians.
 - **autonomous-oncology-agent** — Precision Oncology
 - **bio-clinical-databases-clinvar-lookup** — Query ClinVar for variant pathogenicity classifications, review status, and disease associations via REST API or local VCF. Use when dete...
@@ -825,6 +826,10 @@ _Auto-generated index. 1285 skills across 57 categories. Last refresh: 2026-12-1
 - **bio-proteomics-structural** — Structural proteomics and cross-linking MS analysis using XlinkX, pLink,
 - **deep-visual-proteomics-agent** — AI-driven integration of cellular imaging, laser microdissection, and ultra-sensitive mass spectrometry for spatially-resolved single-cel...
 
+### Radiology_AI (1)
+
+- **braintrace-longitudinal-mri-agent-evaluation** — Evaluate vision-language models and tool-using agents on longitudinal brain MRI with BrainTRACE v2, comparing fixed slices, 3D volumes an...
+
 ### Research_Tools (217)
 
 - **bio-adaptyv** — Cloud laboratory platform for automated protein testing and validation.
@@ -1137,9 +1142,10 @@ _Auto-generated index. 1285 skills across 57 categories. Last refresh: 2026-12-1
 - **genomics-variant-calling** — >-
 - **genomics-vcf-operations** — >-
 
-### literature (1)
+### literature (2)
 
 - **literature** — >-
+- **prediction-powered-case-report-mining** — Estimate how often a finding appears in published biomedical case reports using representative expert labels and prediction-powered infer...
 
 ### metabolomics (8)
 

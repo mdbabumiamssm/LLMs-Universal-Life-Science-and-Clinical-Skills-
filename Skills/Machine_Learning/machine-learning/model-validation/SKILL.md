@@ -32,6 +32,8 @@ allowed-tools:
 
 - Compare numeric and embedding-based clinical risk-prediction pipelines with matched patient splits, leakage controls, comparable tuning budgets, discrimination, calibration, and computational cost assessment using the template below; do not assume either representation is superior.
 
+- Assess whether near-duplicate test observations affect F1 scores and model rankings with an optional similarity-weighted F1 (SW-F1) sensitivity analysis.
+
 ## Clinical Risk-Prediction Comparison Template
 
 The [reviewed study](https://academic.oup.com/jamiaopen/article/9/5/ooag199/8994315) compared 458 engineered numeric features with frozen embeddings of text-serialized versions of the same structured clinical variables, using XGBoost in both pipelines. Numeric inputs used category-specific summaries and imputation; semantic inputs omitted missing variables and used raw values (F1), qualitatively interpreted values (F2), or abnormal findings only (F3). Six encoders, three formats, and six prompt wrappers formed 108 semantic configurations per endpoint. Both pipelines used Optuna; the study's 30 trials per configuration did not constitute equal total search budgets.
@@ -146,6 +148,8 @@ print(f'LOO AUC: {auc:.3f}')
 
 ## Group-Aware Splits
 
+Keep each patient's observations together in every split, including inner tuning folds. Check for train-test overlap in patient IDs, exact duplicates, and near-duplicates before fitting. Investigate matches and correct any leakage before scoring.
+
 ```python
 from sklearn.model_selection import GroupKFold, LeaveOneGroupOut
 
@@ -183,6 +187,14 @@ pipe = Pipeline([
 scores = cross_val_score(pipe, X, y, cv=cv, scoring='roc_auc')
 ```
 
+### Optional SW-F1 sensitivity analysis
+
+When near-duplicates may remain within the test set, use SW-F1 alongside conventional F1. Patient-level grouping and train-test overlap checks remain essential.
+
+1. Prespecify and document the input representation, similarity function, and parameters for all models. For example, use a Gaussian kernel with a stated bandwidth on features standardized using training data.
+2. Within each test fold, weight observation `i` by `w_i = 1 / sum_j k(x_i, x_j)` over all test inputs, including itself. Use similarities in `[0, 1]` with `k(x_i, x_i) = 1`. Sum weights for TP, FP, and FN to compute SW-F1.
+3. Compare F1 and SW-F1 on identical predictions. Report the raw count `n`, total weight `sum(w)`, and effective sample size `n_eff = sum(w)^2 / sum(w^2)`. Retain one observation per duplicate group using a documented rule shared across models, recompute weights and both scores, and report any changes in model rankings.
+
 ## Related Skills
 
 - machine-learning/omics-classifiers - Model training
@@ -197,3 +209,4 @@ scores = cross_val_score(pipe, X, y, cv=cv, scoring='roc_auc')
 - [Numeric versus embedding pipelines for optimized clinical risk prediction. JAMIA Open (2026).](https://pubmed.ncbi.nlm.nih.gov/42921350/)
 - [Safety and accuracy diverge across deployment conditions in clinical large language models. npj Digital Medicine (2026).](https://pubmed.ncbi.nlm.nih.gov/43104005/)
 - [A novel method for analyzing output variations from large language model caused by different input option orders and improving applications of large language models in medicine. JAMIA Open (2026).](https://pubmed.ncbi.nlm.nih.gov/43142108/)
+- [Similarity Weighted F1: How Similarity between Objects Affects Model Evaluation. arXiv (2026).](http://arxiv.org/abs/2612.26974v1)

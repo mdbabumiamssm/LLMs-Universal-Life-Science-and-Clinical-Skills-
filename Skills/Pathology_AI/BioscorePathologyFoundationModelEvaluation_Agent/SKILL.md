@@ -51,6 +51,8 @@ Assess which marker-defined cell identities pathology encoders represent using s
 
 6. **Validate and interpret results.** Check finite embeddings, reconstruction diagnostics, active-feature counts, group coverage, and reproducible seed handling. Flag zero activation denominators and constant maps instead of silently replacing undefined correlations with zero. Verify score aggregation independently on a small worked example. Inspect matched spatial maps for registration artifacts and broad tissue-composition effects. Treat spatial association as evidence about representations, not causal biology or clinical accuracy; missing marker coverage cannot establish an encoder's failure to represent an identity.
 
+7. **Evaluate PAST as a candidate single-cell morpho-molecular foundation model.** Verify the implementation, checkpoint, supported inputs and outputs, and pretraining and fine-tuning cohorts. Check that each H&E crop maps to the measured cell by coordinates and cell ID. Audit patient overlap between training and evaluation cohorts and flag unknowns. Where compatible, compare frozen image embeddings from PAST and established pathology encoders against matched molecular measurements using the same cells, patient splits, and metrics. Document differences in prediction targets and exclude incompatible configurations from direct score comparisons. Report fine-tuned single-cell gene expression prediction separately from patch-level BioScore.
+
 ## Inputs / Outputs
 
 **Inputs**
@@ -75,3 +77,4 @@ Success means a traceable evaluation or explicit readiness report within the tim
 - [A gene informed benchmark for BioScoring of pathology foundation models, arXiv:2611.34930v1](http://arxiv.org/abs/2611.34930v1) — supplied source finding.
 - [Full methods and appendices](https://arxiv.org/html/2611.34930v1) — scoring equations, panel construction, comparison protocol, and release statement.
 - [dictionary_learning](https://github.com/saprmarks/dictionary_learning) — SAE implementation cited by the paper; inspect the pinned revision before use.
+- [Single-cell morpho-molecular foundation modeling from histopathology with PAST](https://pubmed.ncbi.nlm.nih.gov/43126126/) — training included 42 human tissue sections from 40 patients and 7 mouse sections. See the [implementation](https://github.com/Changchun-Yang/past_sc) and [encoder weights](https://huggingface.co/Boyoungc/PAST/tree/main).

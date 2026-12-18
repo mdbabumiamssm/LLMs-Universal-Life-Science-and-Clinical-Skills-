@@ -48,6 +48,10 @@ Evaluate clinical literature retrieval by mapping accepted evidence spans to eve
 
 4. **Compare retrieval configurations under controlled conditions.** Keep corpus, queries, annotation version, candidate depth, fusion policy, and reranker settings fixed except for the factor being tested. Record exact embedding, lexical retrieval, fusion, and reranker implementations and versions. The source explored chunk sizes from 128 to 1024 tokens, overlaps from 0 to 20%, and four retriever configurations; these are study settings, not universal defaults. Its selected hybrid configuration used 384-token chunks with 20% overlap. Do not infer unspecified configuration details from the supplied summary.
 
+   - **Compare Alambic rerankers on CPU.** For [Alambic-S](https://huggingface.co/gwenlake/alambic-s) (68M), [Alambic-M](https://huggingface.co/gwenlake/alambic-m) (120M), and [Alambic-L](https://huggingface.co/gwenlake/alambic-l) (310M), verify weight availability and the Apache 2.0 license at the pinned revision. Test the documented Sentence Transformers `CrossEncoder.rank(query, passages)` interface on CPU with nonsensitive text first. Record any skipped checkpoints and reasons. Keep sensitive inputs, generation, judging, and logs on site.
+
+     Retrieve once per query. Freeze the ordered top-`N` candidates and evidence annotations. Rerank only those candidates and compare each ordering with the original baseline at identical cutoffs `K ≤ N`. Report paired results separately for biomedical literature, clinical questions, and clinical trial retrieval. Include chunk Recall@K, evidence-span recall@K (fraction of the query’s accepted spans fully covered by at least one top-`K` chunk), and nDCG@K. Measure per-query latency and peak resident memory with the same CPU, thread count, and batch size. Hold the generator, prompt, and judge fixed and report the fraction of answer claims supported by each list’s top-`K` context. Mark answer support unavailable if answers are missing.
+
 5. **Compute explicit retrieval metrics.** For each query, let `G` be the unique relevant chunk IDs for its configuration, `R = |G|`, and `L` be the ranked unique retrieved chunk IDs. Use binary relevance and disclose these conventions:
 
    - `Recall@K = |G intersect L[:K]| / R`.
@@ -95,3 +99,4 @@ Evaluate clinical literature retrieval by mapping accepted evidence spans to eve
 ## References
 
 - [How Ground Truth Shapes Retrieval Scores: Evidence-Aware Evaluation of a Retrieval-Augmented Generation System for Breast Lesions](http://arxiv.org/abs/2610.31606v1), arXiv:2610.31606v1, published October 22, 2026. Study details above derive from the supplied finding summary; unspecified implementation details require checking the full paper before claiming replication.
+- [Alambic: Open Medical Rerankers](http://arxiv.org/abs/2612.26959v1), arXiv:2612.26959v1, published December 16, 2026.

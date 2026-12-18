@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T02:14:51.824477+00:00",
+  "generated_at": "2026-12-18T02:24:32.426299+00:00",
   "generator": "ARTIFICIALINTELLIGENCEGROUP-pipeline v1.0",
-  "total_skills": 1285,
+  "total_skills": 1288,
   "total_errors": 16,
   "skills": [
     {
@@ -596,7 +596,7 @@
       ],
       "file_path": "Skills/Agentic_AI/BiomedicalAgentMemoryValidation_Agent/SKILL.md",
       "relative_path": "Agentic_AI/BiomedicalAgentMemoryValidation_Agent/SKILL.md",
-      "last_modified": "2026-12-17T02:11:11.334868+00:00",
+      "last_modified": "2026-12-17T02:15:00.405564+00:00",
       "body_length": 6619,
       "capabilities": [
         "Overview",
@@ -1009,6 +1009,29 @@
       ]
     },
     {
+      "name": "agentic-target-trial-emulation",
+      "description": "Turn a clinical treatment comparison and outcome into an investigator-reviewed target trial protocol, then run and validate a reproducible emulation on locally controlled real-world data.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Clinical/AgenticTargetTrialEmulation_Agent/SKILL.md",
+      "relative_path": "Clinical/AgenticTargetTrialEmulation_Agent/SKILL.md",
+      "last_modified": "2026-12-18T02:13:36.702276+00:00",
+      "body_length": 7951,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
       "name": "clinical-agent-judge-fault-injection-audits",
       "description": "Audit clinical agent judges using verified trajectories and controlled faulty counterparts, measuring safety detection and false positives separately from task success.",
       "tool_type": "",
@@ -1091,8 +1114,8 @@
       ],
       "file_path": "Skills/Clinical/ClinicalLlmEvaluationBenchmarking_Agent/SKILL.md",
       "relative_path": "Clinical/ClinicalLlmEvaluationBenchmarking_Agent/SKILL.md",
-      "last_modified": "2026-11-15T14:46:49.474549+00:00",
-      "body_length": 125651,
+      "last_modified": "2026-12-18T02:13:59.834963+00:00",
+      "body_length": 126673,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
@@ -1473,12 +1496,15 @@
       ],
       "file_path": "Skills/Clinical/Clinical_Workflow_Automation_Agent/SKILL.md",
       "relative_path": "Clinical/Clinical_Workflow_Automation_Agent/SKILL.md",
-      "last_modified": "2026-04-07T19:04:34.453016+00:00",
-      "body_length": 1662,
+      "last_modified": "2026-12-18T02:19:32.442116+00:00",
+      "body_length": 3612,
       "capabilities": [
         "When to Use This Skill",
         "Core Capabilities",
-        "Example Workflow"
+        "Traceability and Execution Control",
+        "Synthetic Workflow Audit",
+        "Example Workflow",
+        "References"
       ]
     },
     {
@@ -1598,7 +1624,7 @@
       ],
       "file_path": "Skills/Clinical/EvidenceBasedGuidelineDrafting_Agent/SKILL.md",
       "relative_path": "Clinical/EvidenceBasedGuidelineDrafting_Agent/SKILL.md",
-      "last_modified": "2026-12-17T02:04:57.469376+00:00",
+      "last_modified": "2026-12-17T02:15:00.405564+00:00",
       "body_length": 7799,
       "capabilities": [
         "Overview",
@@ -10455,7 +10481,7 @@
       ],
       "file_path": "Skills/Foundation_Models/SingleCellTokenizationBenchmark_Agent/SKILL.md",
       "relative_path": "Foundation_Models/SingleCellTokenizationBenchmark_Agent/SKILL.md",
-      "last_modified": "2026-12-17T02:13:19.080570+00:00",
+      "last_modified": "2026-12-17T02:15:00.405564+00:00",
       "body_length": 6189,
       "capabilities": [
         "Overview",
@@ -17587,8 +17613,8 @@
       ],
       "file_path": "Skills/LLM_Research/EvidenceAwareClinicalRagEvaluation_Agent/SKILL.md",
       "relative_path": "LLM_Research/EvidenceAwareClinicalRagEvaluation_Agent/SKILL.md",
-      "last_modified": "2026-10-23T12:43:06.978157+00:00",
-      "body_length": 9468,
+      "last_modified": "2026-12-18T02:17:37.815397+00:00",
+      "body_length": 10884,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
@@ -17610,7 +17636,7 @@
       ],
       "file_path": "Skills/LLM_Research/LlmJudgeCalibrationAndAssurance_Agent/SKILL.md",
       "relative_path": "LLM_Research/LlmJudgeCalibrationAndAssurance_Agent/SKILL.md",
-      "last_modified": "2026-12-17T02:08:12.907813+00:00",
+      "last_modified": "2026-12-17T02:15:00.405564+00:00",
       "body_length": 12054,
       "capabilities": [
         "Overview",
@@ -18229,8 +18255,8 @@
       ],
       "file_path": "Skills/Machine_Learning/machine-learning/model-validation/SKILL.md",
       "relative_path": "Machine_Learning/machine-learning/model-validation/SKILL.md",
-      "last_modified": "2026-12-06T14:14:05.531936+00:00",
-      "body_length": 14032,
+      "last_modified": "2026-12-18T02:14:41.813850+00:00",
+      "body_length": 15531,
       "capabilities": [
         "Core Capabilities",
         "Clinical Risk-Prediction Comparison Template",
@@ -18244,6 +18270,7 @@
         "Group-Aware Splits",
         "CV Strategy Selection",
         "Avoiding Data Leakage",
+        "Optional SW-F1 sensitivity analysis",
         "Related Skills",
         "References"
       ]
@@ -20316,8 +20343,8 @@
       ],
       "file_path": "Skills/Pathology_AI/BioscorePathologyFoundationModelEvaluation_Agent/SKILL.md",
       "relative_path": "Pathology_AI/BioscorePathologyFoundationModelEvaluation_Agent/SKILL.md",
-      "last_modified": "2026-11-26T15:35:34.298123+00:00",
-      "body_length": 6599,
+      "last_modified": "2026-12-18T02:21:16.925868+00:00",
+      "body_length": 7696,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
@@ -20339,8 +20366,8 @@
       ],
       "file_path": "Skills/Pathology_AI/Computational_Pathology_Agent/SKILL.md",
       "relative_path": "Pathology_AI/Computational_Pathology_Agent/SKILL.md",
-      "last_modified": "2026-12-13T02:11:41.442535+00:00",
-      "body_length": 5297,
+      "last_modified": "2026-12-18T02:20:34.244878+00:00",
+      "body_length": 6462,
       "capabilities": [
         "Overview",
         "Capabilities",
@@ -20454,7 +20481,7 @@
       ],
       "file_path": "Skills/Pathology_AI/PathologyCrossDomainSegmentationBenchmark_Agent/SKILL.md",
       "relative_path": "Pathology_AI/PathologyCrossDomainSegmentationBenchmark_Agent/SKILL.md",
-      "last_modified": "2026-12-17T02:12:32.560607+00:00",
+      "last_modified": "2026-12-17T02:15:00.405564+00:00",
       "body_length": 7476,
       "capabilities": [
         "Overview",
@@ -21892,6 +21919,29 @@
         "Safety",
         "Integration with Orchestrator",
         "Citations"
+      ]
+    },
+    {
+      "name": "braintrace-longitudinal-mri-agent-evaluation",
+      "description": "Evaluate vision-language models and tool-using agents on longitudinal brain MRI with BrainTRACE v2, comparing fixed slices, 3D volumes and specialist tools through finding-level report scoring and clinician review.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Radiology_AI/BraintraceLongitudinalMriAgentEvaluation_Agent/SKILL.md",
+      "relative_path": "Radiology_AI/BraintraceLongitudinalMriAgentEvaluation_Agent/SKILL.md",
+      "last_modified": "2026-12-18T02:09:18.757780+00:00",
+      "body_length": 7204,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
       ]
     },
     {
@@ -36059,6 +36109,29 @@
         "Safety",
         "Integration with Orchestrator",
         "Citations"
+      ]
+    },
+    {
+      "name": "prediction-powered-case-report-mining",
+      "description": "Estimate how often a finding appears in published biomedical case reports using representative expert labels and prediction-powered inference to correct LLM bias and quantify uncertainty.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/literature/PredictionPoweredCaseReportMining_Agent/SKILL.md",
+      "relative_path": "literature/PredictionPoweredCaseReportMining_Agent/SKILL.md",
+      "last_modified": "2026-12-18T02:07:31.841368+00:00",
+      "body_length": 9137,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
       ]
     },
     {
