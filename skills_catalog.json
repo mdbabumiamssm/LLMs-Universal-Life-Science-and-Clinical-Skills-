@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T02:24:32.426299+00:00",
+  "generated_at": "2026-12-19T15:14:26.012114+00:00",
   "generator": "ARTIFICIALINTELLIGENCEGROUP-pipeline v1.0",
   "total_skills": 1288,
   "total_errors": 16,
@@ -1021,7 +1021,7 @@
       ],
       "file_path": "Skills/Clinical/AgenticTargetTrialEmulation_Agent/SKILL.md",
       "relative_path": "Clinical/AgenticTargetTrialEmulation_Agent/SKILL.md",
-      "last_modified": "2026-12-18T02:13:36.702276+00:00",
+      "last_modified": "2026-12-18T02:24:39.260402+00:00",
       "body_length": 7951,
       "capabilities": [
         "Overview",
@@ -1114,7 +1114,7 @@
       ],
       "file_path": "Skills/Clinical/ClinicalLlmEvaluationBenchmarking_Agent/SKILL.md",
       "relative_path": "Clinical/ClinicalLlmEvaluationBenchmarking_Agent/SKILL.md",
-      "last_modified": "2026-12-18T02:13:59.834963+00:00",
+      "last_modified": "2026-12-18T02:24:39.261402+00:00",
       "body_length": 126673,
       "capabilities": [
         "Overview",
@@ -1496,7 +1496,7 @@
       ],
       "file_path": "Skills/Clinical/Clinical_Workflow_Automation_Agent/SKILL.md",
       "relative_path": "Clinical/Clinical_Workflow_Automation_Agent/SKILL.md",
-      "last_modified": "2026-12-18T02:19:32.442116+00:00",
+      "last_modified": "2026-12-18T02:24:39.261402+00:00",
       "body_length": 3612,
       "capabilities": [
         "When to Use This Skill",
@@ -17613,7 +17613,7 @@
       ],
       "file_path": "Skills/LLM_Research/EvidenceAwareClinicalRagEvaluation_Agent/SKILL.md",
       "relative_path": "LLM_Research/EvidenceAwareClinicalRagEvaluation_Agent/SKILL.md",
-      "last_modified": "2026-12-18T02:17:37.815397+00:00",
+      "last_modified": "2026-12-18T02:24:39.261402+00:00",
       "body_length": 10884,
       "capabilities": [
         "Overview",
@@ -18255,7 +18255,7 @@
       ],
       "file_path": "Skills/Machine_Learning/machine-learning/model-validation/SKILL.md",
       "relative_path": "Machine_Learning/machine-learning/model-validation/SKILL.md",
-      "last_modified": "2026-12-18T02:14:41.813850+00:00",
+      "last_modified": "2026-12-18T02:24:39.261402+00:00",
       "body_length": 15531,
       "capabilities": [
         "Core Capabilities",
@@ -20343,7 +20343,7 @@
       ],
       "file_path": "Skills/Pathology_AI/BioscorePathologyFoundationModelEvaluation_Agent/SKILL.md",
       "relative_path": "Pathology_AI/BioscorePathologyFoundationModelEvaluation_Agent/SKILL.md",
-      "last_modified": "2026-12-18T02:21:16.925868+00:00",
+      "last_modified": "2026-12-18T02:24:39.261402+00:00",
       "body_length": 7696,
       "capabilities": [
         "Overview",
@@ -20366,7 +20366,7 @@
       ],
       "file_path": "Skills/Pathology_AI/Computational_Pathology_Agent/SKILL.md",
       "relative_path": "Pathology_AI/Computational_Pathology_Agent/SKILL.md",
-      "last_modified": "2026-12-18T02:20:34.244878+00:00",
+      "last_modified": "2026-12-18T02:24:39.261402+00:00",
       "body_length": 6462,
       "capabilities": [
         "Overview",
@@ -21934,7 +21934,7 @@
       ],
       "file_path": "Skills/Radiology_AI/BraintraceLongitudinalMriAgentEvaluation_Agent/SKILL.md",
       "relative_path": "Radiology_AI/BraintraceLongitudinalMriAgentEvaluation_Agent/SKILL.md",
-      "last_modified": "2026-12-18T02:09:18.757780+00:00",
+      "last_modified": "2026-12-18T02:24:39.261402+00:00",
       "body_length": 7204,
       "capabilities": [
         "Overview",
@@ -36124,7 +36124,7 @@
       ],
       "file_path": "Skills/literature/PredictionPoweredCaseReportMining_Agent/SKILL.md",
       "relative_path": "literature/PredictionPoweredCaseReportMining_Agent/SKILL.md",
-      "last_modified": "2026-12-18T02:07:31.841368+00:00",
+      "last_modified": "2026-12-18T02:24:39.270402+00:00",
       "body_length": 9137,
       "capabilities": [
         "Overview",
