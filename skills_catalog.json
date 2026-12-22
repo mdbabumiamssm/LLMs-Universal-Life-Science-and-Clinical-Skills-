@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T02:21:09.049954+00:00",
+  "generated_at": "2026-12-22T02:21:24.533153+00:00",
   "generator": "ARTIFICIALINTELLIGENCEGROUP-pipeline v1.0",
-  "total_skills": 1288,
+  "total_skills": 1292,
   "total_errors": 16,
   "skills": [
     {
@@ -1114,8 +1114,8 @@
       ],
       "file_path": "Skills/Clinical/ClinicalLlmEvaluationBenchmarking_Agent/SKILL.md",
       "relative_path": "Clinical/ClinicalLlmEvaluationBenchmarking_Agent/SKILL.md",
-      "last_modified": "2026-12-18T02:24:39.261402+00:00",
-      "body_length": 126673,
+      "last_modified": "2026-12-22T02:04:12.867121+00:00",
+      "body_length": 128492,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
@@ -1438,8 +1438,8 @@
       ],
       "file_path": "Skills/Clinical/Clinical_NLP/SKILL.md",
       "relative_path": "Clinical/Clinical_NLP/SKILL.md",
-      "last_modified": "2026-12-13T02:11:41.442535+00:00",
-      "body_length": 118503,
+      "last_modified": "2026-12-22T02:06:16.017024+00:00",
+      "body_length": 120038,
       "capabilities": [
         "When to Use This Skill",
         "Core Capabilities",
@@ -3006,6 +3006,29 @@
         "Virtual Screening Pipeline",
         "Binding Site Definition",
         "Related Skills"
+      ]
+    },
+    {
+      "name": "cross-cancer-organoid-drug-response-modeling",
+      "description": "Compare unimodal and multimodal models of drug sensitivity in patient-derived organoids using donor-separated validation and held-out cancer types for research.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Drug_Discovery/CrossCancerOrganoidDrugResponseModeling_Agent/SKILL.md",
+      "relative_path": "Drug_Discovery/CrossCancerOrganoidDrugResponseModeling_Agent/SKILL.md",
+      "last_modified": "2026-12-22T02:07:15.298000+00:00",
+      "body_length": 5944,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
       ]
     },
     {
@@ -10458,8 +10481,8 @@
       ],
       "file_path": "Skills/Foundation_Models/SingleCellFoundationModelDataSelection_Agent/SKILL.md",
       "relative_path": "Foundation_Models/SingleCellFoundationModelDataSelection_Agent/SKILL.md",
-      "last_modified": "2026-11-19T14:04:27.674473+00:00",
-      "body_length": 8670,
+      "last_modified": "2026-12-22T02:09:01.242486+00:00",
+      "body_length": 9229,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
@@ -15471,8 +15494,8 @@
       ],
       "file_path": "Skills/Genomics/scFoundation_Model_Agent/SKILL.md",
       "relative_path": "Genomics/scFoundation_Model_Agent/SKILL.md",
-      "last_modified": "2026-12-13T02:11:41.442535+00:00",
-      "body_length": 11008,
+      "last_modified": "2026-12-22T02:10:26.958874+00:00",
+      "body_length": 11472,
       "capabilities": [
         "When to Use This Skill",
         "Core Capabilities",
@@ -17812,6 +17835,29 @@
       "relative_path": "MCP_Servers/BiocontextAiMcpRegistry_Agent/SKILL.md",
       "last_modified": "2026-05-05T17:13:00.261126+00:00",
       "body_length": 3308,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
+      "name": "biomcp-clinical-genomics-evidence-retrieval",
+      "description": "Use the BioMCP CLI or MCP server to retrieve and reconcile PubMed articles, ClinicalTrials.gov studies, ClinVar assertions and openFDA records in a dated evidence table with links to each source.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/MCP_Servers/BiomcpClinicalGenomicsEvidenceRetrieval_Agent/SKILL.md",
+      "relative_path": "MCP_Servers/BiomcpClinicalGenomicsEvidenceRetrieval_Agent/SKILL.md",
+      "last_modified": "2026-12-22T02:17:03.718977+00:00",
+      "body_length": 7465,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
@@ -20366,8 +20412,8 @@
       ],
       "file_path": "Skills/Pathology_AI/Computational_Pathology_Agent/SKILL.md",
       "relative_path": "Pathology_AI/Computational_Pathology_Agent/SKILL.md",
-      "last_modified": "2026-12-18T02:24:39.261402+00:00",
-      "body_length": 6462,
+      "last_modified": "2026-12-22T02:09:33.113853+00:00",
+      "body_length": 7326,
       "capabilities": [
         "Overview",
         "Capabilities",
@@ -20642,6 +20688,29 @@
         "When to Use This Skill",
         "Core Capabilities",
         "Example Usage"
+      ]
+    },
+    {
+      "name": "post-gwas-causal-evidence-integration",
+      "description": "Harmonize GWAS and QTL summary statistics, check ancestry and LD compatibility, and compare Mendelian randomization, colocalization, and TWAS evidence to identify unresolved conflicts at a locus.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Population_Genetics/PostGwasCausalEvidenceIntegration_Agent/SKILL.md",
+      "relative_path": "Population_Genetics/PostGwasCausalEvidenceIntegration_Agent/SKILL.md",
+      "last_modified": "2026-12-22T02:12:46.581037+00:00",
+      "body_length": 9899,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
       ]
     },
     {
@@ -31435,6 +31504,29 @@
       ]
     },
     {
+      "name": "histology-to-single-cell-expression-prediction",
+      "description": "Use VOICE to infer single-cell gene expression from H&E images, verify spatial alignment, and evaluate predictions against measured RNA in patient-separated and tissue-separated cohorts.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Spatial_Omics/HistologyToSingleCellExpressionPrediction_Agent/SKILL.md",
+      "relative_path": "Spatial_Omics/HistologyToSingleCellExpressionPrediction_Agent/SKILL.md",
+      "last_modified": "2026-12-22T02:15:43.422871+00:00",
+      "body_length": 6955,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
       "name": "rigid-motion-aware-spatial-cell-dynamics",
       "description": "Assess spatial transcriptomics time courses for coordinate-frame artifacts and plan or evaluate horizontal flow matching of tissue geometry, molecular state, and cell abundance.",
       "tool_type": "",
@@ -34478,8 +34570,8 @@
       ],
       "file_path": "Skills/Workflow_Management/workflows/biomarker-pipeline/SKILL.md",
       "relative_path": "Workflow_Management/workflows/biomarker-pipeline/SKILL.md",
-      "last_modified": "2026-02-26T15:10:19.360819+00:00",
-      "body_length": 7941,
+      "last_modified": "2026-12-22T02:11:11.249623+00:00",
+      "body_length": 9137,
       "capabilities": [
         "Workflow Overview",
         "Step 1: Data Preparation",
@@ -34492,7 +34584,8 @@
         "Parameter Recommendations",
         "Troubleshooting",
         "Export Results",
-        "Related Skills"
+        "Related Skills",
+        "References"
       ]
     },
     {

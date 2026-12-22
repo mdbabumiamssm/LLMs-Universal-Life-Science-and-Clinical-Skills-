@@ -183,7 +183,7 @@ Copyright (c) 2026 MD BABU MIA, PhD. Open-source components are provided under t
 
 <!-- BEGIN: PIPELINE_INDEX -->
 
-_Auto-generated index. 1288 skills across 58 categories. Last refresh: 2026-12-20T02:21:09.049954+00:00._
+_Auto-generated index. 1292 skills across 58 categories. Last refresh: 2026-12-22T02:21:24.533153+00:00._
 
 ### 3D_Genomics (8)
 
@@ -315,7 +315,7 @@ _Auto-generated index. 1288 skills across 58 categories. Last refresh: 2026-12-2
 - **bio-data-visualization-upset-plots** — Create UpSet plots to visualize set intersections as an alternative to Venn diagrams using UpSetR or upsetplot. Use when comparing overla...
 - **bio-data-visualization-volcano-customization** — Create publication-ready volcano plots with custom thresholds, gene labels, and highlighting using ggplot2, EnhancedVolcano, or matplotli...
 
-### Drug_Discovery (32)
+### Drug_Discovery (33)
 
 - **agentd-drug-discovery** — Use the AgentD workflow to mine evidence, design molecules, and rank candidates with SAR plus ADMET annotations for early drug discovery ...
 - **antibody-design-agent** — An advanced agent for de novo antibody design and optimization using state-of-the-art protein language models (MAGE, RFdiffusion).
@@ -334,6 +334,7 @@ _Auto-generated index. 1288 skills across 58 categories. Last refresh: 2026-12-2
 - **chematagent-drug-discovery** — Chemical Lab Agent
 - **chemcrow-drug-discovery** — An LLM chemistry agent with expert-designed tools for organic synthesis, drug discovery, and materials design.
 - **chemical-property-lookup** — Compute RDKit-driven molecular properties (MW, logP, TPSA, QED, Lipinski) for a SMILES string to support downstream drug discovery tools.
+- **cross-cancer-organoid-drug-response-modeling** — Compare unimodal and multimodal models of drug sensitivity in patient-derived organoids using donor-separated validation and held-out can...
 - **deepsems-ocean-biosynthetic-llm-agent** — Agentic workflow that applies a DeepSeMS-style large language model to mine biosynthetic gene clusters and secondary metabolite potential...
 - **mage-antibody-generator** — Ab seq forge
 - **molecular-glue-discovery-agent** — AI-powered molecular glue discovery for targeted protein degradation, enabling neo-substrate recruitment and undruggable target degradati...
@@ -631,10 +632,11 @@ _Auto-generated index. 1288 skills across 58 categories. Last refresh: 2026-12-2
 
 - **cellular-senescence-agent** — AI-powered analysis of cellular senescence for aging research, cancer therapy response, and senolytic drug development.
 
-### MCP_Servers (14)
+### MCP_Servers (15)
 
 - **bio-mcpmed-bioinformatics-server** — Model Context Protocol (MCP) server for bioinformatics web services like
 - **biocontext-ai-mcp-registry** — Use the BioContextAI Registry to discover, compare, and select biomedical MCP servers for bioinformatics, systems biology, and biomedical...
+- **biomcp-clinical-genomics-evidence-retrieval** — Use the BioMCP CLI or MCP server to retrieve and reconcile PubMed articles, ClinicalTrials.gov studies, ClinVar assertions and openFDA re...
 - **biomcp-server** — MCP bio bridge
 - **biomed-agent-mcp** — A general-purpose biomedical knowledge assistant that connects to MCP biomedical data sources (OpenTargets, Monarch, MyGene, MyChem, MyDi...
 - **biorxiv-medrxiv-mcp-search** — Connect to the bioRxiv/medRxiv MCP server to search preprints by DOI, date interval, keyword, or author and retrieve version-aware record...
@@ -770,7 +772,7 @@ _Auto-generated index. 1288 skills across 58 categories. Last refresh: 2026-12-2
 - **biokernel** — Biomedical OS Core & MCP Server
 - **meta-prompter** — Automatic prompt engineering & optimization
 
-### Population_Genetics (21)
+### Population_Genetics (22)
 
 - **bio-comparative-genomics-ancestral-reconstruction** — Reconstruct ancestral sequences at phylogenetic nodes using PAML and IQ-TREE marginal likelihood methods. Infer ancient protein sequences...
 - **bio-comparative-genomics-hgt-detection** — Detect horizontal gene transfer events using HGTector, compositional analysis, and phylogenetic incongruence methods. Identify foreign ge...
@@ -793,6 +795,7 @@ _Auto-generated index. 1288 skills across 58 categories. Last refresh: 2026-12-2
 - **bio-population-genetics-population-structure** — Analyze population structure using PCA and admixture analysis with PLINK and ADMIXTURE. Identify population clusters, assess ancestry pro...
 - **bio-population-genetics-scikit-allel-analysis** — Python population genetics with scikit-allel. Read VCF files, compute allele frequencies, calculate diversity statistics, perform PCA, an...
 - **bio-population-genetics-selection-statistics** — Detect signatures of natural selection using Fst, Tajima's D, iHS, XP-EHH, and other selection statistics. Calculate population different...
+- **post-gwas-causal-evidence-integration** — Harmonize GWAS and QTL summary statistics, check ancestry and LD compatibility, and compare Mendelian randomization, colocalization, and ...
 
 ### Precision_Medicine (3)
 
@@ -948,7 +951,7 @@ _Auto-generated index. 1288 skills across 58 categories. Last refresh: 2026-12-2
 - **react-best-practices** — A comprehensive guide and rule set for writing clean, performant, and maintainable React code.
 - **semantic-code-indexing** — Indexes code into a knowledge graph, enabling natural language search, impact analysis, and architectural understanding for AI agents.
 
-### Spatial_Omics (21)
+### Spatial_Omics (22)
 
 - **bio-spatial-annotate** — Cell type annotation for spatial transcriptomics data using marker-based
 - **bio-spatial-cnv** — Copy number variation inference from spatial transcriptomics expression
@@ -966,6 +969,7 @@ _Auto-generated index. 1288 skills across 58 categories. Last refresh: 2026-12-2
 - **bio-spatial-trajectory** — Trajectory inference and pseudotime analysis for spatial transcriptomics
 - **bio-spatial-velocity** — RNA velocity and cellular dynamics analysis for spatial transcriptomics
 - **direction-aware-spatial-transcriptomics** — Prepare and evaluate spatial transcriptomics representations using spatially informative genes and directional cellular neighborhoods, wi...
+- **histology-to-single-cell-expression-prediction** — Use VOICE to infer single-cell gene expression from H&E images, verify spatial alignment, and evaluate predictions against measured RNA i...
 - **rigid-motion-aware-spatial-cell-dynamics** — Assess spatial transcriptomics time courses for coordinate-frame artifacts and plan or evaluate horizontal flow matching of tissue geomet...
 - **scatter-spatial-cell-state-deconvolution** — Prepare and validate SCATTER analyses of mixed spatial transcriptomic spots to estimate cell-type proportions and spot-specific relative ...
 - **spadag-spatial-regulatory-graph-inference** — Prepare spatial transcriptomics data and use SpaDAG to infer regional directed regulatory graphs, quantify posterior uncertainty, and inv...

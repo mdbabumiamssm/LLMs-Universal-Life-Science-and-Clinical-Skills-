@@ -726,6 +726,15 @@ Use the systematic review and experimental benchmark of AI-generated clinical-no
    Run each case and its clinician-verified, meaning-preserving paraphrases under identical model settings. Compare each paraphrase’s triage label with the model’s label for the original case. Report agreement and rates of shifts to higher and lower urgency, both overall and by paraphrase type. Have clinicians adjudicate which shifts would change care. Report the frequency of these clinically consequential shifts and accuracy against clinician-adjudicated reference labels by paraphrase type.
    If model internals are accessible, optionally examine when predicted labels stabilize across layers and measure the distance of case representations from the class boundary. Report these exploratory diagnostics separately from validated clinical performance metrics.
 
+226. **Prompt sensitivity and reproducibility in clinical response evaluation (PMID 43222638)**
+     Freeze the clinical cases and candidate responses from each model version. Create semantically equivalent variants of the evaluation prompt by rephrasing instructions while preserving the rubric, scoring anchors, clinical context, and output format. Have a reviewer verify equivalence before testing.
+
+     Have each evaluator score every response under every prompt in repeated independent runs. Predeclare the repeat count, mask response provenance, and randomize presentation order within each run. Log the order, exact prompts, response and evaluator IDs, model versions, run IDs, temperature, top-p, token limit, and seeds when available. Keep decoding settings fixed and use the same seed schedule across variants.
+
+     For each prompt pair, compare disagreement on identical responses with disagreement between repeats of the same prompt and evaluator. Report exact agreement for categorical labels and weighted Cohen’s kappa for paired ordinal ratings. Compute 95% confidence intervals by bootstrapping cases, retaining all responses, prompts, evaluators, and runs for each sampled case.
+
+     Report each comparison as `source of variation | conditions compared | factors held fixed | cases | repeats | agreement metric | estimate | 95% CI`. Separate prompt changes, repeat runs, response models, and evaluators. Vary one factor at a time within matched cases. For model comparisons, hold the evaluation prompt and evaluator fixed. For evaluator comparisons, hold the response and prompt fixed.
+
 ## On-Prem Clinical LLM Deployment Risk Evaluation
 
 When an evaluation includes open-source reasoning model distillations, including distilled DeepSeek-R1 derivatives, for on-premises diagnosis tasks, treat comparative findings such as the 2026 J Med Syst study as a prompt for pre-deployment evaluation rather than as evidence of local clinical readiness, and document risk controls for:
@@ -780,3 +789,4 @@ When an evaluation includes open-source reasoning model distillations, including
 - PubMed: Vahedi H, Jafarizadeh A. "Statistical Pitfalls in Large Language Model Evaluation: A Practical Guide to Study Design and Analysis." J Clin Epidemiol. 2026 Oct 30. https://pubmed.ncbi.nlm.nih.gov/42962902/
 - PubMed: Zhou J et al. "Challenges of Single-Reference Benchmarks for Clinical Reasoning in Large Language Model-Based Decision Support." J Med Internet Res. 2026 Nov 13;28:e99019. https://pubmed.ncbi.nlm.nih.gov/43024856/
 - arXiv: Khullar M, Shetty T, Bhatti KS, Shi ZR. "Characterizing Paraphrase Inconsistency through Representational Geometry in LLM-Based Clinical Triage." 2026 Dec 16. http://arxiv.org/abs/2612.27016v1
+- PubMed: Dinc R, Ardiç N. "Prompt Sensitivity and Reproducibility in Large Language Model-Based Clinical Response Evaluation: Experimental Study." JMIR AI. 2026 Dec 21. https://pubmed.ncbi.nlm.nih.gov/43222638/

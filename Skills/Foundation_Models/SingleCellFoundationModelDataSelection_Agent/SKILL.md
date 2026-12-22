@@ -56,6 +56,8 @@ Use the scFM-dataselection workflow to investigate how pretraining dataset size 
 
 8. **Compare and report downstream evidence.** Keep zero-shot and fine-tuned results separate and document any trained classifier or probe used with frozen embeddings. Use metric definitions from the selected evaluation code, including direction, aggregation, and evaluated cell counts. Report individual seeds and variability when replicates exist, include available matched baselines, and distinguish batch mixing from biological signal preservation. Link each score to its checkpoint, subset, split, and log; leave missing measurements empty with a reason. Do not infer a universal optimal dataset size or diversity strategy from a single task or model.
 
+9. **Audit study provenance and ranking sensitivity.** For each source study, record donors, tissues, technologies, preprocessing history, and any known overlap with pretraining data. Compare random-cell, donor-held-out, and study-held-out evaluations on the same downstream tasks. For each task, report how model rankings change when varying the split definition, preprocessing choice, or evaluation metric one at a time.
+
 ## Inputs / Outputs
 
 **Inputs**
@@ -81,3 +83,4 @@ Use the scFM-dataselection workflow to investigate how pretraining dataset size 
 - [Downsampling workflow](https://github.com/microsoft/scFM-dataselection/blob/main/downsampling/README.md) — sampling methods and data preparation.
 - [Split helper implementation](https://github.com/microsoft/scFM-dataselection/blob/main/downsampling/train_val_test_split.py) — cell-index partitioning and return order.
 - [Plotting notebooks](https://github.com/microsoft/scFM-dataselection/tree/main/plotting) — result visualization artifacts to inspect before execution.
+- [Study Provenance and Evaluation Sensitivity in Single-Cell Foundation Model Benchmarks](https://pubmed.ncbi.nlm.nih.gov/43218833/).

@@ -60,6 +60,12 @@ Expression matrix + Metadata
 Validated biomarker panel + classifier
 ```
 
+- **PUMA challenge–inspired example for advanced melanoma treated with immune checkpoint inhibitors**
+  - Prespecify clinical endpoints (e.g., objective response and overall survival from treatment initiation) and adjustment covariates (e.g., age, performance status, and treatment regimen).
+  - For each patient and immune cell subset, pool pretreatment counts and tissue areas across regions separately for tumor and stroma. Divide counts by area within each compartment and use the difference in densities (tumor minus stroma) as the spatial feature. Split and resample by patient.
+  - Compare an abundance-only baseline (overall density per subset) with a model adding spatial features, using the same covariates and folds. Repeat the analysis in independent cohorts and compare effect estimates and changes in held-out performance.
+  - Report associations within treated cohorts. Assess treatment-specific predictive utility separately by testing a prespecified biomarker-by-treatment interaction against an appropriate comparator treatment.
+
 ## Step 1: Data Preparation
 
 ```python
@@ -267,6 +273,10 @@ joblib.dump(scaler, 'feature_scaler.joblib')
 - machine-learning/prediction-explanation - SHAP and LIME interpretation
 - differential-expression/de-results - Pre-filter with DE genes
 - pathway-analysis/go-enrichment - Functional enrichment of biomarkers
+
+## References
+
+- [PUMA challenge results on immune cell distribution and outcomes in advanced melanoma](https://pubmed.ncbi.nlm.nih.gov/42777602/)
 
 
 <!-- AUTHOR_SIGNATURE: 9a7f3c2e-MD-BABU-MIA-2026-MSSM-SECURE -->

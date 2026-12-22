@@ -188,6 +188,17 @@ The **Clinical NLP Skill** converts free-text clinical notes into structured dat
 
 125. **EEG-report seizure and ictal-interictal continuum extraction (candidate workflow)**: Extract documented report findings, not diagnoses from raw EEG. The [study abstract](https://pubmed.ncbi.nlm.nih.gov/43038589/) describes normalization, rule-based segment filtering, focused prompts, LLM extraction, and post-processing. Reported fields comprise seizure presence, count, burden, and timing, plus frequency and prevalence of lateralized/generalized periodic discharges (LPD/GPD) and generalized/lateralized rhythmic delta activity (GRDA/LRDA). Evaluation used 1,500 balanced expert-reviewed samples from a pipeline applied to 156,582 reports across three health systems. Average seizure accuracy was 0.94; pattern-detection accuracy was LPD 0.97, GPD 0.96, and GRDA/LRDA 0.97. Mean frequency/prevalence agreement was 0.94/0.93; the abstract does not identify the agreement statistic. Full annotation labels, temporal normalization, negation rules, reviewer counts, and reference-standard adjudication remain unverified because full methods were inaccessible. As local adaptation requirements, preserve evidence spans and event-time context, separate current findings from historical mentions, explicit negatives, and missing information, and establish clinician-reviewed reference labels before validation. Do not infer the study's specificity by site without resolving its inconsistent institution counts, or treat these results as benchmarks for this skill's basic extractor.
 126. **Structured EEG report example (local adaptation)**. For each mention, record `entity_type` (`seizure` or `ictal_interictal_continuum_pattern`), `pattern_name` when applicable, `assertion_status` (affirmed, negated, or uncertain), `temporal_context` (current recording, historical, or unclear), and `evidence_spans` (verbatim text with zero-based, end-exclusive character offsets in the original report). For “Prior seizures, none during this recording,” record an affirmed historical seizure mention and a negated current one. Keep all reports from each patient in a single data split. Have clinicians adjudicate ambiguous wording before scoring. Report precision, recall, and F1 separately for entity extraction (exact span and type) and report-level classification (current status of each finding, distinguishing unmentioned from negated).
+127. **EEG report extraction for research cohorts (local example)**. Export capability 126’s `entity_type` as `event_type`. Record the uncertainty cue verbatim or use `none_stated`. Limit negation to the finding it modifies.
+
+     **Synthetic EEG report** “Prior seizures. No seizures on this EEG. Possible ictal-interictal continuum pattern on this EEG.”
+
+     | `event_type` | `temporal_context` | `assertion_status` | `uncertainty` | `evidence_spans` (text and offsets) |
+     |---|---|---|---|---|
+     | `seizure` | historical | affirmed | `none_stated` | “Prior seizures” `[0, 14)` |
+     | `seizure` | current recording | negated | `none_stated` | “No seizures on this EEG” `[16, 39)` |
+     | `ictal_interictal_continuum_pattern` | current recording | uncertain | “Possible” | “Possible ictal-interictal continuum pattern on this EEG” `[41, 96)` |
+
+     For a cohort requiring an affirmed finding on the current recording, neither event qualifies. Flag the possible pattern for review. Keep each patient’s reports together in one of the training, validation, or test sets. On held-out patients, compare cohort membership against independent clinician labels. Have clinicians adjudicate false inclusions and exclusions against the original reports and record whether each error arose from event type, timing, negation scope, uncertainty, or span selection.
 
 ## Workflow
 
@@ -439,5 +450,7 @@ Keep the two transport assertions separately while counting Access to care only 
 *   https://pubmed.ncbi.nlm.nih.gov/43095285/ — Additional schema and validation review for the temporal/contextual example above; temporal and need-assertion fields are local extensions, not reported study outputs.
 
 *   https://pubmed.ncbi.nlm.nih.gov/43038589/ — Automated extraction of seizures and ictal-interictal continuum patterns from EEG reports to enable large-scale neurophysiology and neurocritical care research. Int J Med Inform, 2027 Feb; online 2026 Nov 13. Abstract reviewed; full annotation and reference-standard methods remain unverified. https://doi.org/10.1016/j.ijmedinf.2026.106816.
+
+*   https://pubmed.ncbi.nlm.nih.gov/43038589/ — EEG extraction task for capability 127. The synthetic report, cohort rule, and clinician error review are local examples.
 
 <!-- AUTHOR_SIGNATURE: 9a7f3c2e-MD-BABU-MIA-2026-MSSM-SECURE -->
