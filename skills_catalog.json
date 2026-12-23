@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T02:21:24.533153+00:00",
+  "generated_at": "2026-12-23T02:14:14.305943+00:00",
   "generator": "ARTIFICIALINTELLIGENCEGROUP-pipeline v1.0",
-  "total_skills": 1292,
+  "total_skills": 1296,
   "total_errors": 16,
   "skills": [
     {
@@ -1114,7 +1114,7 @@
       ],
       "file_path": "Skills/Clinical/ClinicalLlmEvaluationBenchmarking_Agent/SKILL.md",
       "relative_path": "Clinical/ClinicalLlmEvaluationBenchmarking_Agent/SKILL.md",
-      "last_modified": "2026-12-22T02:04:12.867121+00:00",
+      "last_modified": "2026-12-22T02:21:33.784108+00:00",
       "body_length": 128492,
       "capabilities": [
         "Overview",
@@ -1438,7 +1438,7 @@
       ],
       "file_path": "Skills/Clinical/Clinical_NLP/SKILL.md",
       "relative_path": "Clinical/Clinical_NLP/SKILL.md",
-      "last_modified": "2026-12-22T02:06:16.017024+00:00",
+      "last_modified": "2026-12-22T02:21:33.784108+00:00",
       "body_length": 120038,
       "capabilities": [
         "When to Use This Skill",
@@ -1679,6 +1679,32 @@
         "When to Use This Skill",
         "Core Capabilities",
         "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
+      "name": "medical-ai-agent-prospective-validation",
+      "description": "Design or review medical AI agent studies, audit tool use and decision quality, and identify evidence gaps across retrospective benchmarks, prospective silent evaluation and supervised clinical use.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Clinical/MedicalAiAgentProspectiveValidation_Agent/SKILL.md",
+      "relative_path": "Clinical/MedicalAiAgentProspectiveValidation_Agent/SKILL.md",
+      "last_modified": "2026-12-23T02:09:10.411570+00:00",
+      "body_length": 13939,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "Inputs",
+        "Output 1 \u2014 Protocol checklist",
+        "Output 2 \u2014 Evidence-gap assessment",
         "References"
       ]
     },
@@ -3021,7 +3047,7 @@
       ],
       "file_path": "Skills/Drug_Discovery/CrossCancerOrganoidDrugResponseModeling_Agent/SKILL.md",
       "relative_path": "Drug_Discovery/CrossCancerOrganoidDrugResponseModeling_Agent/SKILL.md",
-      "last_modified": "2026-12-22T02:07:15.298000+00:00",
+      "last_modified": "2026-12-22T02:21:33.784108+00:00",
       "body_length": 5944,
       "capabilities": [
         "Overview",
@@ -10422,6 +10448,29 @@
       ]
     },
     {
+      "name": "heimdall-single-cell-tokenization-benchmark",
+      "description": "Use Heimdall to compare single-cell RNA tokenizers on held-out studies, audit gene coverage and truncation, and isolate tokenizer effects with matched models and expression baselines.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Foundation_Models/HeimdallSingleCellTokenizationBenchmark_Agent/SKILL.md",
+      "relative_path": "Foundation_Models/HeimdallSingleCellTokenizationBenchmark_Agent/SKILL.md",
+      "last_modified": "2026-12-23T02:10:55.860797+00:00",
+      "body_length": 8813,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
       "name": "heimdall-single-cell-tokenization-evaluation",
       "description": "Evaluate how tokenization affects single-cell foundation models with Heimdall, reproducing documented comparisons under controlled preprocessing, partitions, model settings, and evaluation tasks.",
       "tool_type": "",
@@ -10481,7 +10530,7 @@
       ],
       "file_path": "Skills/Foundation_Models/SingleCellFoundationModelDataSelection_Agent/SKILL.md",
       "relative_path": "Foundation_Models/SingleCellFoundationModelDataSelection_Agent/SKILL.md",
-      "last_modified": "2026-12-22T02:09:01.242486+00:00",
+      "last_modified": "2026-12-22T02:21:33.784108+00:00",
       "body_length": 9229,
       "capabilities": [
         "Overview",
@@ -15494,7 +15543,7 @@
       ],
       "file_path": "Skills/Genomics/scFoundation_Model_Agent/SKILL.md",
       "relative_path": "Genomics/scFoundation_Model_Agent/SKILL.md",
-      "last_modified": "2026-12-22T02:10:26.958874+00:00",
+      "last_modified": "2026-12-22T02:21:33.784108+00:00",
       "body_length": 11472,
       "capabilities": [
         "When to Use This Skill",
@@ -15987,6 +16036,29 @@
       "relative_path": "Imaging_Analysis/CellPaintingDomainShiftEvaluation_Agent/SKILL.md",
       "last_modified": "2026-10-22T13:07:07.663723+00:00",
       "body_length": 8357,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
+      "name": "medical-imaging-reader-error-overlap",
+      "description": "Compare shared false negatives and the fraction of misses caught by a second reader in AI\u2013AI and human\u2013AI medical imaging pairs using matched operating points and patient-level resampling.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Imaging_Analysis/MedicalImagingReaderErrorOverlap_Agent/SKILL.md",
+      "relative_path": "Imaging_Analysis/MedicalImagingReaderErrorOverlap_Agent/SKILL.md",
+      "last_modified": "2026-12-23T02:05:38.182886+00:00",
+      "body_length": 6468,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
@@ -17844,6 +17916,29 @@
       ]
     },
     {
+      "name": "biomcp-biomedical-evidence-retrieval",
+      "description": "Use the BioMCP CLI or MCP server to search PubMed, ClinicalTrials.gov, ClinVar and openFDA, reconcile record identifiers and report deduplicated evidence with source links and limitations.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/MCP_Servers/BiomcpBiomedicalEvidenceRetrieval_Agent/SKILL.md",
+      "relative_path": "MCP_Servers/BiomcpBiomedicalEvidenceRetrieval_Agent/SKILL.md",
+      "last_modified": "2026-12-23T02:14:05.272211+00:00",
+      "body_length": 7176,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
       "name": "biomcp-clinical-genomics-evidence-retrieval",
       "description": "Use the BioMCP CLI or MCP server to retrieve and reconcile PubMed articles, ClinicalTrials.gov studies, ClinVar assertions and openFDA records in a dated evidence table with links to each source.",
       "tool_type": "",
@@ -17856,7 +17951,7 @@
       ],
       "file_path": "Skills/MCP_Servers/BiomcpClinicalGenomicsEvidenceRetrieval_Agent/SKILL.md",
       "relative_path": "MCP_Servers/BiomcpClinicalGenomicsEvidenceRetrieval_Agent/SKILL.md",
-      "last_modified": "2026-12-22T02:17:03.718977+00:00",
+      "last_modified": "2026-12-22T02:21:33.785108+00:00",
       "body_length": 7465,
       "capabilities": [
         "Overview",
@@ -20412,7 +20507,7 @@
       ],
       "file_path": "Skills/Pathology_AI/Computational_Pathology_Agent/SKILL.md",
       "relative_path": "Pathology_AI/Computational_Pathology_Agent/SKILL.md",
-      "last_modified": "2026-12-22T02:09:33.113853+00:00",
+      "last_modified": "2026-12-22T02:21:33.785108+00:00",
       "body_length": 7326,
       "capabilities": [
         "Overview",
@@ -20703,7 +20798,7 @@
       ],
       "file_path": "Skills/Population_Genetics/PostGwasCausalEvidenceIntegration_Agent/SKILL.md",
       "relative_path": "Population_Genetics/PostGwasCausalEvidenceIntegration_Agent/SKILL.md",
-      "last_modified": "2026-12-22T02:12:46.581037+00:00",
+      "last_modified": "2026-12-22T02:21:33.785108+00:00",
       "body_length": 9899,
       "capabilities": [
         "Overview",
@@ -31516,7 +31611,7 @@
       ],
       "file_path": "Skills/Spatial_Omics/HistologyToSingleCellExpressionPrediction_Agent/SKILL.md",
       "relative_path": "Spatial_Omics/HistologyToSingleCellExpressionPrediction_Agent/SKILL.md",
-      "last_modified": "2026-12-22T02:15:43.422871+00:00",
+      "last_modified": "2026-12-22T02:21:33.785108+00:00",
       "body_length": 6955,
       "capabilities": [
         "Overview",
@@ -34570,7 +34665,7 @@
       ],
       "file_path": "Skills/Workflow_Management/workflows/biomarker-pipeline/SKILL.md",
       "relative_path": "Workflow_Management/workflows/biomarker-pipeline/SKILL.md",
-      "last_modified": "2026-12-22T02:11:11.249623+00:00",
+      "last_modified": "2026-12-22T02:21:33.785108+00:00",
       "body_length": 9137,
       "capabilities": [
         "Workflow Overview",
