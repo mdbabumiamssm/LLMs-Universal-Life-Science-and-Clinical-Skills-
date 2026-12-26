@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T03:58:02.980432+00:00",
+  "generated_at": "2026-12-26T02:11:16.778111+00:00",
   "generator": "ARTIFICIALINTELLIGENCEGROUP-pipeline v1.0",
-  "total_skills": 1296,
+  "total_skills": 1301,
   "total_errors": 16,
   "skills": [
     {
@@ -1046,6 +1046,29 @@
       "relative_path": "Clinical/ClinicalAgentJudgeFaultInjectionAudits_Agent/SKILL.md",
       "last_modified": "2026-11-25T16:28:41.667399+00:00",
       "body_length": 8492,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
+      "name": "clinical-agent-safety-regression-gates",
+      "description": "Evaluate clinical AI agent revisions and changes to their repair procedures before deployment using paired holdout cases, clinical regression review, subgroup checks, and abstention gates.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Clinical/ClinicalAgentSafetyRegressionGates_Agent/SKILL.md",
+      "relative_path": "Clinical/ClinicalAgentSafetyRegressionGates_Agent/SKILL.md",
+      "last_modified": "2026-12-26T02:06:57.166343+00:00",
+      "body_length": 6714,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
@@ -10462,6 +10485,29 @@
       "relative_path": "Foundation_Models/HeimdallSingleCellTokenizationBenchmark_Agent/SKILL.md",
       "last_modified": "2026-12-23T02:14:26.773117+00:00",
       "body_length": 8813,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
+      "name": "heimdall-single-cell-tokenization-benchmarking",
+      "description": "Use Heimdall to compare single-cell tokenizers under matched preprocessing and leakage-aware splits, quantify vocabulary coverage and information loss, and report reproducible downstream results.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Foundation_Models/HeimdallSingleCellTokenizationBenchmarking_Agent/SKILL.md",
+      "relative_path": "Foundation_Models/HeimdallSingleCellTokenizationBenchmarking_Agent/SKILL.md",
+      "last_modified": "2026-12-26T02:11:12.437522+00:00",
+      "body_length": 6293,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
@@ -20675,6 +20721,29 @@
         "Benchmark Caution: LLM-Based DDI Checks",
         "Workflow",
         "Example Usage",
+        "References"
+      ]
+    },
+    {
+      "name": "faers-agentic-signal-investigation",
+      "description": "Investigate FAERS drug\u2013event reporting signals with reproducible disproportionality screening, six context checks and agent-assisted evidence review for expert pharmacovigilance triage.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Pharma/FaersAgenticSignalInvestigation_Agent/SKILL.md",
+      "relative_path": "Pharma/FaersAgenticSignalInvestigation_Agent/SKILL.md",
+      "last_modified": "2026-12-26T02:05:39.374357+00:00",
+      "body_length": 9517,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
         "References"
       ]
     },
@@ -31393,6 +31462,52 @@
         "Common Errors",
         "Decision Tree",
         "Related Skills"
+      ]
+    },
+    {
+      "name": "feedback-driven-skill-maintenance",
+      "description": "Analyze recurring user corrections in authorized, privacy-screened conversations and propose tested revisions to skill procedures, supporting facts, or selection criteria for human review.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Skills_Automation/FeedbackDrivenSkillMaintenance_Agent/SKILL.md",
+      "relative_path": "Skills_Automation/FeedbackDrivenSkillMaintenance_Agent/SKILL.md",
+      "last_modified": "2026-12-26T02:08:11.231185+00:00",
+      "body_length": 5949,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
+      "name": "waza-agent-skill-evaluation",
+      "description": "Use Microsoft Waza to test skill triggering, custom agents and workflows with isolated scenarios, grade outputs and tool use, and compare baseline and candidate evidence in CI.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Skills_Automation/WazaAgentSkillEvaluation_Agent/SKILL.md",
+      "relative_path": "Skills_Automation/WazaAgentSkillEvaluation_Agent/SKILL.md",
+      "last_modified": "2026-12-26T02:10:23.271052+00:00",
+      "body_length": 7479,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
       ]
     },
     {
