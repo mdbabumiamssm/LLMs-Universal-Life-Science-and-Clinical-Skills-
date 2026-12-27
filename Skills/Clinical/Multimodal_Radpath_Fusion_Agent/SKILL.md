@@ -53,6 +53,8 @@ The **Multimodal Radpath Fusion Agent** integrates diverse clinical data sources
 
 9. **Auditable Evidence Reconciliation** — Apply the BreastAID case study to document agreement, contradictions, and evidence gaps before fusion using the local workflow below.
 
+10. **Breast Cancer Conflict Assessment** — For breast cancer research cases, use the BreastAID-inspired evidence table to record each imaging, pathology, and molecular finding with its provenance. Flag discordant findings and carry unresolved conflicts into the final report.
+
 ## Supported Modalities
 
 | Modality | Data Type | Features Extracted |
@@ -106,6 +108,8 @@ Use this local reporting template for the BreastAID case study. Assign each find
 * Compare findings addressing the same question, lesion, and time point. Flag incompatible conclusions as discordant and cite both row IDs. Classify agreement as concordant. If fewer than two modalities are comparable, mark agreement as indeterminate.
 * Record missing or unusable evidence as unknown, never as a negative finding. Link each conclusion to supporting and conflicting rows and explain how each conflict was resolved or why it remains open.
 * Abstain from the affected conclusion if essential evidence is unavailable, source alignment is uncertain, or an unresolved contradiction could change the decision. Send the table and specific question to the relevant radiologist, pathologist, or multidisciplinary tumor board for review.
+
+* For each unresolved conflict, include both findings, their source row IDs, the affected conclusion, and the reason it remains open in the final report. Record whether specialist review was requested and the question for the reviewer.
 
 ## Example Usage
 
@@ -227,6 +231,13 @@ python3 Skills/Clinical/Multimodal_Radpath_Fusion_Agent/multimodal_fusion.py \
 | Calibration | ECE <0.1 | Trust probabilities |
 
 Evaluate concordant and discordant cases separately using their pre-fusion classifications. For each group, report case counts, accuracy against an expert reference among answered cases, and the fraction of all cases in which the agent abstained. Report indeterminate cases separately.
+
+For held-out breast cancer research cases, evaluate the following against specialist review of the same available evidence.
+
+* **Missing-modality robustness** — Withhold one modality at a time and report changes in accuracy, abstentions, and conflict detection relative to complete cases.
+* **Consistency** — Repeat each assessment with the same evidence in a different order and compare conflict labels, conclusions, and referral decisions.
+* **Auditability** — Check that reviewers can trace conclusions and conflicts to the original sources and that every unresolved conflict remains visible in the report.
+* **Specialist referral** — Count missed and unnecessary referrals against specialist judgments and check that each referral identifies the relevant evidence and review question.
 
 ## Author
 

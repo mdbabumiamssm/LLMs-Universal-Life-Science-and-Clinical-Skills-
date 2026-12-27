@@ -735,6 +735,11 @@ Use the systematic review and experimental benchmark of AI-generated clinical-no
 
      Report each comparison as `source of variation | conditions compared | factors held fixed | cases | repeats | agreement metric | estimate | 95% CI`. Separate prompt changes, repeat runs, response models, and evaluators. Vary one factor at a time within matched cases. For model comparisons, hold the evaluation prompt and evaluator fixed. For evaluator comparisons, hold the response and prompt fixed.
 
+227. **Mental health benchmark selection (PMID 43239985)**
+     Use the systematic scoping review to identify candidate benchmarks. Compare them in a table with one row per benchmark and columns for intended use, population, language, reference standard, conversational format, and safety coverage. Select benchmarks that match the planned use and document any gaps.
+
+     Before interpreting aggregate performance, check for data leakage between training and test sets, compare demographic representation with the target population, and verify how experts adjudicated disputed labels. Score inappropriate reassurance and escalation failures separately against the reference standard. Mark untested safety outcomes as unassessed.
+
 ## On-Prem Clinical LLM Deployment Risk Evaluation
 
 When an evaluation includes open-source reasoning model distillations, including distilled DeepSeek-R1 derivatives, for on-premises diagnosis tasks, treat comparative findings such as the 2026 J Med Syst study as a prompt for pre-deployment evaluation rather than as evidence of local clinical readiness, and document risk controls for:
@@ -790,3 +795,4 @@ When an evaluation includes open-source reasoning model distillations, including
 - PubMed: Zhou J et al. "Challenges of Single-Reference Benchmarks for Clinical Reasoning in Large Language Model-Based Decision Support." J Med Internet Res. 2026 Nov 13;28:e99019. https://pubmed.ncbi.nlm.nih.gov/43024856/
 - arXiv: Khullar M, Shetty T, Bhatti KS, Shi ZR. "Characterizing Paraphrase Inconsistency through Representational Geometry in LLM-Based Clinical Triage." 2026 Dec 16. http://arxiv.org/abs/2612.27016v1
 - PubMed: Dinc R, Ardiç N. "Prompt Sensitivity and Reproducibility in Large Language Model-Based Clinical Response Evaluation: Experimental Study." JMIR AI. 2026 Dec 21. https://pubmed.ncbi.nlm.nih.gov/43222638/
+- PubMed: Flathers M, Nguyen PA, Noorily J, Herpertz J, Cong S. "Mental Health Benchmarks for Large Language Models: Systematic Scoping Review." J Med Internet Res. 2026 Dec 24. https://pubmed.ncbi.nlm.nih.gov/43239985/

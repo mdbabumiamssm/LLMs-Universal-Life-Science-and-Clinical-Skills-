@@ -44,6 +44,7 @@ Use this skill to draft a research protocol or assess evidence for a medical AI 
 4. **Prespecify outcomes and analysis.** Align the primary endpoint with the claim. Define the effect to estimate, reference standard, observation window, denominators, analysis and precision target before examining results.
 5. **Audit the whole agent.** Reconstruct each handoff from observable inputs, tool calls and outputs. Test whether errors reach a recommendation, whether the system detects them and whether correction restores an acceptable result.
 6. **Evaluate oversight and harm.** Separate what the agent proposed, what clinicians saw, what they did and what happened to patients. Assign independent reviewers and specify who can suspend or restart the study.
+7. **Appraise randomized decision support.** Use the rheumatology trial below to assess what the comparison establishes about diagnostic decisions, patient benefit and harm.
 
 ## Inputs / Outputs
 
@@ -114,6 +115,18 @@ Close with a recommendation to hold, revise or submit the next phase for review.
 
 For reports, reconcile counts from eligibility through follow-up, including failed runs and unexposed cases. Document amendments, version changes, adverse events and deviations from prespecified analyses. Use DECIDE-AI for early clinical evaluations, SPIRIT-AI for trial protocols and CONSORT-AI for randomized trial reports.
 
+#### Prospective validation case study — randomized rheumatology trial
+
+Use the trial of certified LLM-based diagnostic decision support in rheumatology (PMID 43241124) to populate the evidence-gap assessment. Product certification alone does not demonstrate clinical benefit. Base each benefit claim on the corresponding outcome measured across trial arms. Mark missing details as unreported.
+
+- [ ] **Randomization.** Extract the unit of allocation, sequence generation, allocation concealment and handling of clustering or repeated cases.
+- [ ] **Clinicians and patients.** Record clinician specialty, experience and training, patient eligibility, demographics and diagnostic case mix by arm. Identify whether clinicians assessed live patients or case descriptions.
+- [ ] **Comparator conditions.** Describe the information, tools and time available in each arm and when clinicians could see AI advice.
+- [ ] **Diagnostic endpoints.** Identify the primary and secondary measures, reference standard, assessment timing, arm-specific denominators and effect estimates with uncertainty.
+- [ ] **Clinician reliance.** Extract how investigators measured changes in diagnoses, acceptance of incorrect advice and overrides. Distinguish agreement from a documented change after exposure.
+- [ ] **Adverse outcomes.** Record how investigators sought harms, follow-up duration and events by arm. Distinguish potential diagnostic harm from observed patient harm and missing surveillance from zero events.
+- [ ] **Generalizability.** Compare the trial setting, clinician expertise, patient mix, workflow and product version with the intended use. State which differences limit transfer to other specialties or sites and whether follow-up supports claims about patient outcomes.
+
 ## References
 
 - Yu H, Huang Z, Song B. [Medical AI Agents: Evidence Gaps, Methodological Standards, and a Roadmap to Prospective Validation](https://pubmed.ncbi.nlm.nih.gov/43226748/). J Med Internet Res. 2026. Article e112250. [Full text, Tables 2–5 and prospective pilot](https://www.jmir.org/2026/1/e112250).
@@ -121,3 +134,4 @@ For reports, reconcile counts from eligibility through follow-up, including fail
 - [DECIDE-AI early-stage clinical evaluation reporting guideline](https://pubmed.ncbi.nlm.nih.gov/35585198/).
 - [SPIRIT-AI extension for clinical trial protocols](https://pubmed.ncbi.nlm.nih.gov/32908284/).
 - [CONSORT-AI extension for clinical trial reports](https://pubmed.ncbi.nlm.nih.gov/33328048/).
+- [Certified large language model-based diagnostic decision support in rheumatology: a randomised controlled trial](https://pubmed.ncbi.nlm.nih.gov/43241124/). RMD Open. 2026 Dec 24.

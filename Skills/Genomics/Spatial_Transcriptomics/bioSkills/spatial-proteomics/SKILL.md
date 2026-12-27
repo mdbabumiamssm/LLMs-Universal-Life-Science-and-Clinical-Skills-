@@ -70,6 +70,8 @@ sm.tl.cluster(adata, method='leiden', resolution=1.0)
 
 ## Spatial Analysis
 
+- **Explore associations with clinical outcomes.** Use the PUMA melanoma challenge as a reference for patients with advanced melanoma treated with immune checkpoint inhibitors. Harmonize immune-cell phenotype labels across samples and define tissue compartments (e.g., tumor and stroma). Within each compartment, measure neighborhood enrichment and nearest-neighbor distances between specified cell types. Aggregate each metric across fields and slides per patient, then link patient IDs to follow-up time and event status for survival analysis. Correct for multiple testing across the associations examined. Treat associations as exploratory. A predictive biomarker requires independent validation that treatment benefit varies with the marker.
+
 ```python
 # Build spatial neighbors graph
 sm.tl.spatial_distance(adata, x_coordinate='X', y_coordinate='Y')
@@ -122,6 +124,10 @@ sq.gr.spatial_neighbors(adata_rna)
 - spatial-transcriptomics/spatial-neighbors - Spatial graph construction
 - spatial-transcriptomics/spatial-domains - Domain identification
 - imaging-mass-cytometry/phenotyping - IMC-specific analysis
+
+## References
+
+- [PUMA challenge on spatial immune-cell distributions and clinical outcomes in advanced melanoma (PMID 42777602)](https://pubmed.ncbi.nlm.nih.gov/42777602/)
 
 
 <!-- AUTHOR_SIGNATURE: 9a7f3c2e-MD-BABU-MIA-2026-MSSM-SECURE -->
