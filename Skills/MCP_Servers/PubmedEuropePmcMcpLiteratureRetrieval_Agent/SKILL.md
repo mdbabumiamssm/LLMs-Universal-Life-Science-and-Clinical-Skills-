@@ -44,6 +44,7 @@ Use the referenced MCP server to search biomedical literature and retrieve metad
 3. **Retrieve records.** Use `pubmed_fetch_articles` for PMIDs; use `pubmed_europepmc_fetch` with search-result pairs `{source, epmcId}`.
 4. **Retrieve available text.** `pubmed_fetch_fulltext` accepts PMIDs, PMCIDs, or DOIs and tries PMC, Europe PMC, then Unpaywall.
 5. **Build references.** Use `pubmed_format_citations`, `pubmed_find_related`, and `pubmed_convert_ids`; conversion covers PMC-indexed articles only.
+6. **Discover related papers (optional).** Use Consensus MCP for semantic search alongside structured PubMed and Europe PMC searches.
 
 ### Setup and transport
 
@@ -73,6 +74,8 @@ Optional environment settings include `NCBI_API_KEY`, `NCBI_ADMIN_EMAIL`, and `U
 
 The allowed shell and fetch tools do not themselves provide an MCP session. Use an available MCP-capable client or shell bridge that supports initialization, tool discovery, and tool calls; if unavailable, report that prerequisite instead of fabricating results.
 
+For Consensus, connect separately to `https://mcp.consensus.app/mcp` via Streamable HTTP and verify the advertised `search` schema. Limited anonymous search is available. For authenticated access, use OAuth or a Consensus API key as a Bearer token. If unavailable, record the limitation and continue with the structured searches.
+
 ### Reproducible retrieval workflow
 
 1. Define the question, date boundaries, eligible study types, database coverage, and desired result limit. Avoid including patient-identifying information in queries.
@@ -82,6 +85,14 @@ The allowed shell and fetch tools do not themselves provide an MCP session. Use 
 5. Fetch selected records and preserve original identifiers. Deduplicate using verified identifier mappings; retain source-specific records when a match remains uncertain. Do not treat an unmapped DOI as proof that an article does not exist.
 6. Retrieve full text only when needed. Record provider, license when supplied, truncation, and availability per article. Distinguish search snippets, abstracts, and full text in the evidence report.
 7. Attach citations to supported claims. Preserve correction or retraction notices when returned and label preprints separately. Citation formatting does not establish study validity.
+
+### Optional semantic search comparison
+
+1. Before searching, fix a reference set of known relevant papers with verified identifiers. Use the same question, eligibility criteria, date range, and result limit across sources where supported.
+2. Log each source, tool, UTC time, exact natural-language question or structured query, filters, and actual cutoff. Preserve each hit's rank, source link, and original identifiers.
+3. Reconcile normalized DOIs with PMIDs, PMCIDs, and Europe PMC source/ID pairs against the original records. If identifiers are missing, use title, authors, and year to locate candidates. Merge only confirmed matches, retaining all source links and ranks.
+4. Report reference papers found out of the predefined total for each search, shared and unique hits, and missed references. Note plan limits, missing fields, unsupported filters, indexing gaps, and inaccessible text. Mark failed searches as unavailable.
+5. Independently check each proposed claim against the original study's abstract or full text via PubMed, Europe PMC, or the publisher. Cite the primary record and flag unsupported or unverifiable claims. Treat Consensus summaries as leads only.
 
 ### Unavailable content and errors
 
@@ -102,3 +113,4 @@ The allowed shell and fetch tools do not themselves provide an MCP session. Use 
 ## References
 
 - [pubmed-mcp-server — repository, installation, configuration, and tool reference](https://github.com/cyanheads/pubmed-mcp-server)
+- [Consensus MCP — connection, semantic search, and access limits](https://github.com/Consensus-NLP/consensus-mcp)

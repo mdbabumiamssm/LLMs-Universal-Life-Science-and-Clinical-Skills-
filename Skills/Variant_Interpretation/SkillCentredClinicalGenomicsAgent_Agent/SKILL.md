@@ -45,6 +45,7 @@ This skill organizes research interpretation of genomic findings into explicit e
 3. **Versioned evidence retrieval.** Record source releases, retrieval dates, query parameters, and record identifiers so later changes can be explained.
 4. **Traceable interpretation.** Link each proposed criterion or conclusion to evidence, a specific rule, and any assumptions or unresolved conflicts.
 5. **Expert review and research evaluation.** Produce an auditable draft with review gates; keep successful workflow execution separate from classification correctness or clinical benefit.
+6. **External validation of LLM-generated phenotype–genotype associations.** Check each proposed association against independent, versioned evidence and report precision, evidence coverage, and adjudication outcomes.
 
 ### Method grounding and limits
 
@@ -126,6 +127,14 @@ When evaluating this workflow, define the reference standard, evidence cutoff, t
 
 Report task-level concordance separately from case-level agreement, repeat consistency, execution failures, unsupported evidence assignments, and observed runtime. Count failures explicitly rather than silently dropping cases. Keep expert acceptability and self-reported time savings separate from objective correctness. Results from this implementation must be measured independently and must never inherit ClinGeX's reported performance.
 
+**External validation of LLM-generated associations**
+
+1. Freeze the proposals and record the sources used during generation. Map phenotype terms to HPO IDs and genes to HGNC IDs, retaining original labels and any variant or disease context. Deduplicate equivalent assertions and flag ambiguous mappings for review.
+2. Compare each assertion with independent evidence for the same context. Log source releases and record IDs in the ledger. Trace records to underlying studies and cohorts, count shared evidence once, and flag potential circular validation. Exclude evidence reused from generation or of uncertain independence from scoring.
+3. Label an assertion `supported` for affirmative evidence, `contradicted` for explicit counterevidence, or `unsupported` when a completed search finds neither. Send conflicting evidence for expert adjudication. Record decisions and reasons, keeping unresolved conflicts, ambiguous mappings, and failed searches separate as `unassessed`.
+
+Report final counts by outcome, adjudication decisions, and both ratios with their numerators and denominators. Calculate precision among resolved assertions as supported / (supported + contradicted) and evidence coverage as (supported + contradicted) / all distinct proposals. Mark a ratio undefined if its denominator is zero.
+
 ## Inputs / Outputs
 
 ### Inputs
@@ -160,4 +169,5 @@ A successful bounded run returns all applicable components within 15 minutes, wi
 
 - [Advancing Clinical Genomic Analysis with a Skill-Centred Agent — arXiv:2610.40556v1](http://arxiv.org/abs/2610.40556v1), 29 October 2026. Source finding and research performance context.
 - [Full text, including Methods §4.1–4.3 and supplementary evaluation definitions](https://arxiv.org/html/2610.40556v1). Basis for architectural and evaluation distinctions; verify the version before comparisons.
+- [Assessing the reliability of LLM-generated phenotype-genotype associations through external validation](https://pubmed.ncbi.nlm.nih.gov/43243076/). J Am Med Inform Assoc, 26 December 2026.
 

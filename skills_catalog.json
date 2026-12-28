@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27T02:14:30.647884+00:00",
+  "generated_at": "2026-12-28T02:17:00.515494+00:00",
   "generator": "ARTIFICIALINTELLIGENCEGROUP-pipeline v1.0",
-  "total_skills": 1303,
+  "total_skills": 1305,
   "total_errors": 16,
   "skills": [
     {
@@ -1137,7 +1137,7 @@
       ],
       "file_path": "Skills/Clinical/ClinicalLlmEvaluationBenchmarking_Agent/SKILL.md",
       "relative_path": "Clinical/ClinicalLlmEvaluationBenchmarking_Agent/SKILL.md",
-      "last_modified": "2026-12-27T02:03:16.601598+00:00",
+      "last_modified": "2026-12-27T02:14:40.759083+00:00",
       "body_length": 129443,
       "capabilities": [
         "Overview",
@@ -1461,8 +1461,8 @@
       ],
       "file_path": "Skills/Clinical/Clinical_NLP/SKILL.md",
       "relative_path": "Clinical/Clinical_NLP/SKILL.md",
-      "last_modified": "2026-12-22T02:21:33.784108+00:00",
-      "body_length": 120038,
+      "last_modified": "2026-12-28T02:07:13.893511+00:00",
+      "body_length": 121377,
       "capabilities": [
         "When to Use This Skill",
         "Core Capabilities",
@@ -1718,7 +1718,7 @@
       ],
       "file_path": "Skills/Clinical/MedicalAiAgentProspectiveValidation_Agent/SKILL.md",
       "relative_path": "Clinical/MedicalAiAgentProspectiveValidation_Agent/SKILL.md",
-      "last_modified": "2026-12-27T02:02:47.256748+00:00",
+      "last_modified": "2026-12-27T02:14:40.759083+00:00",
       "body_length": 16065,
       "capabilities": [
         "Overview",
@@ -1845,8 +1845,8 @@
       ],
       "file_path": "Skills/Clinical/Multimodal_Radpath_Fusion_Agent/SKILL.md",
       "relative_path": "Clinical/Multimodal_Radpath_Fusion_Agent/SKILL.md",
-      "last_modified": "2026-12-27T02:07:14.365724+00:00",
-      "body_length": 11939,
+      "last_modified": "2026-12-28T02:06:29.850708+00:00",
+      "body_length": 13324,
       "capabilities": [
         "When to Use This Skill",
         "Core Capabilities",
@@ -1865,6 +1865,7 @@
         "Special Considerations",
         "Explainability Methods",
         "Quality Control",
+        "BreastAID-inspired conflict evaluation",
         "Author",
         "References"
       ]
@@ -3104,6 +3105,31 @@
       ]
     },
     {
+      "name": "drug-repurposing-mechanism-audit",
+      "description": "Audit a proposed drug-repurposing mechanism by tracing directed biomedical knowledge graph paths, checking edge provenance and conflicting literature, and separating mechanistic hypotheses from clinical evidence.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Drug_Discovery/DrugRepurposingMechanismAudit_Agent/SKILL.md",
+      "relative_path": "Drug_Discovery/DrugRepurposingMechanismAudit_Agent/SKILL.md",
+      "last_modified": "2026-12-28T02:05:25.824098+00:00",
+      "body_length": 5912,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "Inputs",
+        "Outputs",
+        "References"
+      ]
+    },
+    {
       "name": "knowledge-graph-drug-repurposing-explanations",
       "description": "Audit a proposed drug repurposing mechanism by tracing drug\u2013target\u2013disease paths in a knowledge graph, checking each link against publications, and separating computational hypotheses from experimental evidence.",
       "tool_type": "",
@@ -3116,7 +3142,7 @@
       ],
       "file_path": "Skills/Drug_Discovery/KnowledgeGraphDrugRepurposingExplanations_Agent/SKILL.md",
       "relative_path": "Drug_Discovery/KnowledgeGraphDrugRepurposingExplanations_Agent/SKILL.md",
-      "last_modified": "2026-12-27T02:05:11.351026+00:00",
+      "last_modified": "2026-12-27T02:14:40.759083+00:00",
       "body_length": 6872,
       "capabilities": [
         "Overview",
@@ -13181,8 +13207,8 @@
       ],
       "file_path": "Skills/Genomics/Spatial_Transcriptomics/bioSkills/spatial-proteomics/SKILL.md",
       "relative_path": "Genomics/Spatial_Transcriptomics/bioSkills/spatial-proteomics/SKILL.md",
-      "last_modified": "2026-12-27T02:08:37.315325+00:00",
-      "body_length": 3724,
+      "last_modified": "2026-12-28T02:09:57.426788+00:00",
+      "body_length": 4410,
       "capabilities": [
         "Data Loading",
         "Preprocessing",
@@ -15615,8 +15641,8 @@
       ],
       "file_path": "Skills/Genomics/scFoundation_Model_Agent/SKILL.md",
       "relative_path": "Genomics/scFoundation_Model_Agent/SKILL.md",
-      "last_modified": "2026-12-27T02:08:04.358416+00:00",
-      "body_length": 11919,
+      "last_modified": "2026-12-28T02:08:30.541171+00:00",
+      "body_length": 12796,
       "capabilities": [
         "When to Use This Skill",
         "Core Capabilities",
@@ -18094,7 +18120,7 @@
       ],
       "file_path": "Skills/MCP_Servers/ConsensusMcpSemanticLiteratureSearch_Agent/SKILL.md",
       "relative_path": "MCP_Servers/ConsensusMcpSemanticLiteratureSearch_Agent/SKILL.md",
-      "last_modified": "2026-12-27T02:12:22.786165+00:00",
+      "last_modified": "2026-12-27T02:14:40.759083+00:00",
       "body_length": 5197,
       "capabilities": [
         "Overview",
@@ -18257,14 +18283,15 @@
       ],
       "file_path": "Skills/MCP_Servers/PubmedEuropePmcMcpLiteratureRetrieval_Agent/SKILL.md",
       "relative_path": "MCP_Servers/PubmedEuropePmcMcpLiteratureRetrieval_Agent/SKILL.md",
-      "last_modified": "2026-11-10T15:21:44.804791+00:00",
-      "body_length": 6438,
+      "last_modified": "2026-12-28T02:13:55.949751+00:00",
+      "body_length": 8199,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
         "Core Capabilities",
         "Setup and transport",
         "Reproducible retrieval workflow",
+        "Optional semantic search comparison",
         "Unavailable content and errors",
         "Inputs / Outputs",
         "References"
@@ -20285,6 +20312,29 @@
       ]
     },
     {
+      "name": "oncology-variant-treatment-evidence-extraction",
+      "description": "Extract variant\u2013treatment\u2013cancer associations from published oncology abstracts, normalize identifiers, trace evidence direction to quotations and PMIDs, and evaluate claims against expert adjudication.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Oncology/OncologyVariantTreatmentEvidenceExtraction_Agent/SKILL.md",
+      "relative_path": "Oncology/OncologyVariantTreatmentEvidenceExtraction_Agent/SKILL.md",
+      "last_modified": "2026-12-28T02:03:26.045037+00:00",
+      "body_length": 8773,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
       "name": "organoid-drug-response-agent",
       "description": "AI-powered analysis of patient-derived organoid (PDO) drug screening for personalized oncology treatment selection and biomarker discovery.",
       "tool_type": "",
@@ -20602,8 +20652,8 @@
       ],
       "file_path": "Skills/Pathology_AI/Computational_Pathology_Agent/SKILL.md",
       "relative_path": "Pathology_AI/Computational_Pathology_Agent/SKILL.md",
-      "last_modified": "2026-12-27T02:07:42.611896+00:00",
-      "body_length": 7960,
+      "last_modified": "2026-12-28T02:07:40.817391+00:00",
+      "body_length": 8635,
       "capabilities": [
         "Overview",
         "Capabilities",
@@ -34617,8 +34667,8 @@
       ],
       "file_path": "Skills/Variant_Interpretation/SkillCentredClinicalGenomicsAgent_Agent/SKILL.md",
       "relative_path": "Variant_Interpretation/SkillCentredClinicalGenomicsAgent_Agent/SKILL.md",
-      "last_modified": "2026-10-31T14:07:33.000996+00:00",
-      "body_length": 12465,
+      "last_modified": "2026-12-28T02:03:49.990433+00:00",
+      "body_length": 14183,
       "capabilities": [
         "Overview",
         "When to Use This Skill",

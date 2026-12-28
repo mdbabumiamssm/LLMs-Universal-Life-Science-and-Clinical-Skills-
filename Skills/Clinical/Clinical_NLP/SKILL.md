@@ -200,6 +200,17 @@ The **Clinical NLP Skill** converts free-text clinical notes into structured dat
 
      For a cohort requiring an affirmed finding on the current recording, neither event qualifies. Flag the possible pattern for review. Keep each patient’s reports together in one of the training, validation, or test sets. On held-out patients, compare cohort membership against independent clinician labels. Have clinicians adjudicate false inclusions and exclusions against the original reports and record whether each error arose from event type, timing, negation scope, uncertainty, or span selection.
 
+128. **EEG report extraction with ambiguous wording (local example)**. Add `negation_cue` to capability 127’s fields to capture explicit denials. Set `temporal_context` to `current recording` for both mentions in this synthetic report.
+
+     “A seizure cannot be excluded on this EEG. No ictal-interictal continuum patterns were seen.”
+
+     | `event_type` | `assertion_status` | `negation_cue` | `uncertainty` | `evidence_spans` (text and offsets) |
+     |---|---|---|---|---|
+     | `seizure` | uncertain | `none_stated` | “cannot be excluded” | “A seizure cannot be excluded on this EEG” `[0, 40)` |
+     | `ictal_interictal_continuum_pattern` | negated | “No” | `none_stated` | “No ictal-interictal continuum patterns were seen” `[42, 90)` |
+
+     Preserve “cannot be excluded” as uncertainty and flag it for expert review. Never convert uncertain report language into a definitive diagnosis. Split training, validation, and test sets by patient. On held-out patients, compare predictions with expert-reviewed reference annotations and report precision, recall, F1, and support for each assertion class separately for seizures and ictal-interictal continuum patterns.
+
 ## Workflow
 
 1.  **Input**: A string of clinical text or a text file.
@@ -452,5 +463,7 @@ Keep the two transport assertions separately while counting Access to care only 
 *   https://pubmed.ncbi.nlm.nih.gov/43038589/ — Automated extraction of seizures and ictal-interictal continuum patterns from EEG reports to enable large-scale neurophysiology and neurocritical care research. Int J Med Inform, 2027 Feb; online 2026 Nov 13. Abstract reviewed; full annotation and reference-standard methods remain unverified. https://doi.org/10.1016/j.ijmedinf.2026.106816.
 
 *   https://pubmed.ncbi.nlm.nih.gov/43038589/ — EEG extraction task for capability 127. The synthetic report, cohort rule, and clinician error review are local examples.
+
+*   https://pubmed.ncbi.nlm.nih.gov/43038589/ — EEG report extraction for capability 128. The ambiguity example and per-class validation plan are local adaptations.
 
 <!-- AUTHOR_SIGNATURE: 9a7f3c2e-MD-BABU-MIA-2026-MSSM-SECURE -->

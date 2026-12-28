@@ -55,6 +55,8 @@ The **Multimodal Radpath Fusion Agent** integrates diverse clinical data sources
 
 10. **Breast Cancer Conflict Assessment** — For breast cancer research cases, use the BreastAID-inspired evidence table to record each imaging, pathology, and molecular finding with its provenance. Flag discordant findings and carry unresolved conflicts into the final report.
 
+11. **Multimodal Conflict Evaluation** — Use the BreastAID-inspired evaluation under Quality Control to test fusion with missing or discordant evidence, compare it with unimodal baselines, and generate an auditable conflict report for each run.
+
 ## Supported Modalities
 
 | Modality | Data Type | Features Extracted |
@@ -230,14 +232,21 @@ python3 Skills/Clinical/Multimodal_Radpath_Fusion_Agent/multimodal_fusion.py \
 | Prediction Confidence | >0.6 | Report with confidence |
 | Calibration | ECE <0.1 | Trust probabilities |
 
+### BreastAID-inspired conflict evaluation
+
+Before fusion, record each modality’s findings and provenance in the evidence table above. Have specialists identify contradictory row pairs and the affected decisions independently of the model.
+
 Evaluate concordant and discordant cases separately using their pre-fusion classifications. For each group, report case counts, accuracy against an expert reference among answered cases, and the fraction of all cases in which the agent abstained. Report indeterminate cases separately.
 
 For held-out breast cancer research cases, evaluate the following against specialist review of the same available evidence.
 
 * **Missing-modality robustness** — Withhold one modality at a time and report changes in accuracy, abstentions, and conflict detection relative to complete cases.
+* **Discordant inputs** — Run cases with specialist-confirmed contradictions. Check whether the model flags both rows and the affected decision. Withhold one side of each pair in turn and check that the model distinguishes missing evidence from agreement.
+* **Unimodal baselines** — Run each available modality alone on the same cases and decision question. Compare accuracy among answered cases and abstention rates with fusion using the same reference and original case groups.
 * **Consistency** — Repeat each assessment with the same evidence in a different order and compare conflict labels, conclusions, and referral decisions.
 * **Auditability** — Check that reviewers can trace conclusions and conflicts to the original sources and that every unresolved conflict remains visible in the report.
 * **Specialist referral** — Count missed and unnecessary referrals against specialist judgments and check that each referral identifies the relevant evidence and review question.
+* **Conflict report** — Attach the evidence table for each run, mark withheld rows, and link each conflicting pair to the affected conclusion and resolution or reason for abstention. Apply the abstention criteria above even if confidence is high. Require the relevant specialist or tumor board to review abstained conclusions before release. Record the review question and outcome, marking pending reviews explicitly.
 
 ## Author
 

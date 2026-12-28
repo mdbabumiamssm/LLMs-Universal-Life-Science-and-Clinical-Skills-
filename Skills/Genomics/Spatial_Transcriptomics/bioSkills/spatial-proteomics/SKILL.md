@@ -72,6 +72,8 @@ sm.tl.cluster(adata, method='leiden', resolution=1.0)
 
 - **Explore associations with clinical outcomes.** Use the PUMA melanoma challenge as a reference for patients with advanced melanoma treated with immune checkpoint inhibitors. Harmonize immune-cell phenotype labels across samples and define tissue compartments (e.g., tumor and stroma). Within each compartment, measure neighborhood enrichment and nearest-neighbor distances between specified cell types. Aggregate each metric across fields and slides per patient, then link patient IDs to follow-up time and event status for survival analysis. Correct for multiple testing across the associations examined. Treat associations as exploratory. A predictive biomarker requires independent validation that treatment benefit varies with the marker.
 
+- **PUMA-inspired survival analysis example.** Before examining outcomes, prespecify the immune-cell pairs, neighborhood radius, survival endpoint, censoring rules, model, and covariates. Convert cell centroid coordinates from pixels to micrometers using each image’s scale. Within each field and compartment, count cells of subset A whose nearest subset B cell falls within the radius. For each patient and compartment, sum these counts across nonoverlapping fields and slides and divide by the corresponding evaluable tissue area in mm². Test the association between this density and survival, controlling the false discovery rate across the planned cell-pair and compartment tests.
+
 ```python
 # Build spatial neighbors graph
 sm.tl.spatial_distance(adata, x_coordinate='X', y_coordinate='Y')
