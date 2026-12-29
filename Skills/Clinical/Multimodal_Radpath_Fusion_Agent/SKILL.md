@@ -57,6 +57,8 @@ The **Multimodal Radpath Fusion Agent** integrates diverse clinical data sources
 
 11. **Multimodal Conflict Evaluation** — Use the BreastAID-inspired evaluation under Quality Control to test fusion with missing or discordant evidence, compare it with unimodal baselines, and generate an auditable conflict report for each run.
 
+12. **BreastAID-Inspired Conflict Review** — Test breast cancer research cases in which imaging, pathology, or clinical observations disagree. Record each modality separately and distinguish missing inputs from those withheld for ablation. Withhold one modality at a time and trace each synthesized conclusion to its supporting and conflicting row IDs before and after each ablation. Refer every unresolved conflict to the relevant specialist and record the outcome or pending status.
+
 ## Supported Modalities
 
 | Modality | Data Type | Features Extracted |

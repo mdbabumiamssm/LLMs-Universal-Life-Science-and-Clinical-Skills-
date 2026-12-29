@@ -211,6 +211,17 @@ The **Clinical NLP Skill** converts free-text clinical notes into structured dat
 
      Preserve “cannot be excluded” as uncertainty and flag it for expert review. Never convert uncertain report language into a definitive diagnosis. Split training, validation, and test sets by patient. On held-out patients, compare predictions with expert-reviewed reference annotations and report precision, recall, F1, and support for each assertion class separately for seizures and ictal-interictal continuum patterns.
 
+129. **Observation time and duration in EEG research (local example)**. Extend capability 127 with `observation_time` and `duration` for each seizure or ictal-interictal continuum mention. Use `null` for missing values. Keep times and durations tied to the finding they describe.
+
+     **Synthetic EEG report** “Prior seizures. At 10:15 on this EEG, a possible ictal-interictal continuum pattern lasted 30 seconds.”
+
+     | `event_type` | `temporal_context` | `observation_time` | `duration` | `assertion_status` | `uncertainty` | `evidence_spans` (text and offsets) |
+     |---|---|---|---|---|---|---|
+     | `seizure` | historical | `null` | `null` | affirmed | `none_stated` | “Prior seizures” `[0, 14)` |
+     | `ictal_interictal_continuum_pattern` | current recording | `10:15` | `30 seconds` | uncertain | “possible” | “At 10:15 on this EEG, a possible ictal-interictal continuum pattern lasted 30 seconds” `[16, 101)` |
+
+     Split reports by patient so no test patient appears in training or validation. Have clinicians independently annotate the test reports and resolve disagreements before scoring. Compare extracted spans and field values against these annotations separately for historical and current mentions.
+
 ## Workflow
 
 1.  **Input**: A string of clinical text or a text file.
@@ -465,5 +476,7 @@ Keep the two transport assertions separately while counting Access to care only 
 *   https://pubmed.ncbi.nlm.nih.gov/43038589/ — EEG extraction task for capability 127. The synthetic report, cohort rule, and clinician error review are local examples.
 
 *   https://pubmed.ncbi.nlm.nih.gov/43038589/ — EEG report extraction for capability 128. The ambiguity example and per-class validation plan are local adaptations.
+
+*   https://pubmed.ncbi.nlm.nih.gov/43038589/ — EEG research context for capability 129. The timing example and evaluation plan are local adaptations.
 
 <!-- AUTHOR_SIGNATURE: 9a7f3c2e-MD-BABU-MIA-2026-MSSM-SECURE -->

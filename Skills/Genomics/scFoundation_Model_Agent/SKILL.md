@@ -63,6 +63,8 @@ The **scFoundation Model Agent** provides a unified interface to leverage state-
 
 14. **Cross-dataset generalization of scREFINE**. Hold out each dataset in turn. Use only the remaining datasets to fit preprocessing parameters, train the refinement head, and tune model and clustering settings. Apply the fixed pipeline to the held-out cells and reveal their labels only after clustering. For each dataset and annotation budget, report changes in ARI, NMI, and within-cell-type batch mixing relative to the original scGPT embeddings.
 
+15. **Biological conservation and variability with scREFINE**. At each fixed label budget, repeatedly subsample labeled training cells while holding evaluation cells and clustering seeds fixed. Use evaluation labels only after clustering to score agreement (ARI and NMI) and biological conservation. For the latter, compare the fraction of each cell’s nearest neighbors that share its annotated cell type, using the same neighborhood size in both representations. Report this fraction by cell type. For each metric, summarize paired differences between scREFINE and unchanged scGPT embeddings as the median and interquartile range across runs for each donor and dataset. Report the spread of these medians across donors and datasets separately.
+
 ## Supported Foundation Models
 
 | Model | Parameters | Training Data | Strengths |

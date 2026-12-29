@@ -183,7 +183,7 @@ Copyright (c) 2026 MD BABU MIA, PhD. Open-source components are provided under t
 
 <!-- BEGIN: PIPELINE_INDEX -->
 
-_Auto-generated index. 1305 skills across 59 categories. Last refresh: 2026-12-28T02:17:00.515494+00:00._
+_Auto-generated index. 1306 skills across 59 categories. Last refresh: 2026-12-29T02:16:35.927752+00:00._
 
 ### 3D_Genomics (8)
 
@@ -967,7 +967,7 @@ _Auto-generated index. 1305 skills across 59 categories. Last refresh: 2026-12-2
 - **react-best-practices** — A comprehensive guide and rule set for writing clean, performant, and maintainable React code.
 - **semantic-code-indexing** — Indexes code into a knowledge graph, enabling natural language search, impact analysis, and architectural understanding for AI agents.
 
-### Spatial_Omics (22)
+### Spatial_Omics (23)
 
 - **bio-spatial-annotate** — Cell type annotation for spatial transcriptomics data using marker-based
 - **bio-spatial-cnv** — Copy number variation inference from spatial transcriptomics expression
@@ -990,6 +990,7 @@ _Auto-generated index. 1305 skills across 59 categories. Last refresh: 2026-12-2
 - **scatter-spatial-cell-state-deconvolution** — Prepare and validate SCATTER analyses of mixed spatial transcriptomic spots to estimate cell-type proportions and spot-specific relative ...
 - **spadag-spatial-regulatory-graph-inference** — Prepare spatial transcriptomics data and use SpaDAG to infer regional directed regulatory graphs, quantify posterior uncertainty, and inv...
 - **spatial-omics-state-abundance-causal-analysis** — Separate neighboring-cell state and cell-type replacement associations in spatial omics using buffered cross-fitting, spatial uncertainty...
+- **spatial-transcriptomics-domain-transfer-stgptnet** — Fine-tune stGPTNet on annotated spatial transcriptomics sections, transfer tissue domains to independent samples, and compare domain agre...
 - **voice-histology-transcriptome-prediction** — Prepare H&E images for VOICE single-cell transcriptome prediction, verify model access and spatial alignment, and evaluate predicted expr...
 
 ### Structural_Biology (12)
