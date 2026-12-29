@@ -158,10 +158,11 @@ pytest -q biokernel/tests
 ## 👤 Principal investigator and maintainer
 
 **MD BABU MIA, PhD**<br>
-Assistant Professor of Hematology and Medical Oncology, Machine Learning and AI<br>
+Founder and CEO of BioMedsAI, Inc
+Ex.Assistant Professor of Hematology and Medical Oncology, Machine Learning and AI<br>
 Mount Sinai Tisch Cancer Institute<br>
 Icahn School of Medicine at Mount Sinai<br>
-Email: communications@biomedsai.com
+Email: mdbabumia@biomedsai.com
 
 ## BioMedsAI
 
