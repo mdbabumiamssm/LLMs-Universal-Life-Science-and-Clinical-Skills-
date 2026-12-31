@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T02:14:12.841595+00:00",
+  "generated_at": "2026-12-31T02:13:42.306882+00:00",
   "generator": "ARTIFICIALINTELLIGENCEGROUP-pipeline v1.0",
-  "total_skills": 1309,
+  "total_skills": 1314,
   "total_errors": 16,
   "skills": [
     {
@@ -18083,6 +18083,29 @@
       ]
     },
     {
+      "name": "biomcp-cross-database-evidence-retrieval",
+      "description": "Use BioMCP via CLI or MCP to link PubMed articles, ClinicalTrials.gov trials, ClinVar variants and openFDA labels in reproducible evidence tables that flag conflicts and gaps.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/MCP_Servers/BiomcpCrossDatabaseEvidenceRetrieval_Agent/SKILL.md",
+      "relative_path": "MCP_Servers/BiomcpCrossDatabaseEvidenceRetrieval_Agent/SKILL.md",
+      "last_modified": "2026-12-31T02:13:35.089825+00:00",
+      "body_length": 9878,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
       "name": "biomcp-cross-source-biomedical-evidence-retrieval",
       "description": "Use the BioMCP CLI or MCP server to retrieve and reconcile PubMed, ClinicalTrials.gov, ClinVar, and openFDA records in a dated evidence table with source links, conflicts, and limitations.",
       "tool_type": "",
@@ -18495,6 +18518,29 @@
       "relative_path": "Machine_Learning/SurvivalModelSelectionAndBenchmarking_Agent/SKILL.md",
       "last_modified": "2026-11-19T14:00:27.385150+00:00",
       "body_length": 10161,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
+      "name": "tabular-missingness-shift-audit",
+      "description": "Audit TabPFN and other tabular classifiers for missingness signals that weaken or reverse across sites or periods using controlled masks, imputation comparisons and held-out calibration checks.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Machine_Learning/TabularMissingnessShiftAudit_Agent/SKILL.md",
+      "relative_path": "Machine_Learning/TabularMissingnessShiftAudit_Agent/SKILL.md",
+      "last_modified": "2026-12-31T02:06:29.529369+00:00",
+      "body_length": 6962,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
@@ -19384,6 +19430,34 @@
         "Setup Checklist",
         "Standard Workflow",
         "Tips & Guardrails",
+        "References"
+      ]
+    },
+    {
+      "name": "multiomics-foundation-model-workflows",
+      "description": "Select and evaluate BulkRNABert, MOJO or CellScribe for cancer and single-cell research by checking assay compatibility, checkpoint terms, inference and performance across cohorts.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Multi_Omics/MultiomicsFoundationModelWorkflows_Agent/SKILL.md",
+      "relative_path": "Multi_Omics/MultiomicsFoundationModelWorkflows_Agent/SKILL.md",
+      "last_modified": "2026-12-31T02:10:25.659276+00:00",
+      "body_length": 14944,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Model selection and limitations",
+        "Checkpoints, rights and runtime",
+        "Input checks",
+        "Reproducible inference checks",
+        "Patient-level and cross-cohort evaluation",
+        "Inputs / Outputs",
         "References"
       ]
     },
@@ -20723,6 +20797,29 @@
       "relative_path": "Pathology_AI/CrossOrganCrossScannerSegmentationBenchmark_Agent/SKILL.md",
       "last_modified": "2026-12-30T02:08:53.698421+00:00",
       "body_length": 7869,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
+      "name": "cross-organ-scanner-pathology-evaluation",
+      "description": "Evaluate adenocarcinoma segmentation across unseen organs and scanners using patient-level splits, per-domain metrics, uncertainty estimates, and stain and magnification sensitivity tests.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Pathology_AI/CrossOrganScannerPathologyEvaluation_Agent/SKILL.md",
+      "relative_path": "Pathology_AI/CrossOrganScannerPathologyEvaluation_Agent/SKILL.md",
+      "last_modified": "2026-12-31T02:07:52.809666+00:00",
+      "body_length": 7645,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
@@ -22337,6 +22434,29 @@
       "relative_path": "Radiology_AI/BraintraceLongitudinalMriAgentEvaluation_Agent/SKILL.md",
       "last_modified": "2026-12-18T02:24:39.261402+00:00",
       "body_length": 7204,
+      "capabilities": [
+        "Overview",
+        "When to Use This Skill",
+        "Core Capabilities",
+        "Inputs / Outputs",
+        "References"
+      ]
+    },
+    {
+      "name": "rectal-mri-structured-report-audit",
+      "description": "Structure rectal cancer MRI narratives with field-level evidence and audit extraction against paired synthetic records for missingness, unit errors, unsupported assertions and staging conflicts.",
+      "tool_type": "",
+      "primary_tool": "",
+      "measurable_outcome": "Execute skill workflow successfully with valid output within 15 minutes.",
+      "allowed-tools": [
+        "read_file",
+        "run_shell_command",
+        "web_fetch"
+      ],
+      "file_path": "Skills/Radiology_AI/RectalMriStructuredReportAudit_Agent/SKILL.md",
+      "relative_path": "Radiology_AI/RectalMriStructuredReportAudit_Agent/SKILL.md",
+      "last_modified": "2026-12-31T02:04:48.205956+00:00",
+      "body_length": 6626,
       "capabilities": [
         "Overview",
         "When to Use This Skill",
